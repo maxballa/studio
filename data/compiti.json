@@ -1,6 +1,5 @@
 {
   "compiti": [
-    { "id": "2026-11-06-tecnologia-verifica", "consegna": "2026-11-06", "materia": "Tecnologia", "tipo": "studio", "testo": "Verifica: ripassare appunti e libro da pag. 150 a pag. 158", "sessione": "tecnologia-verifica-edilizia-150-158" },
     { "id": "2026-11-11-storia-verifica", "consegna": "2026-11-11", "materia": "Storia", "tipo": "studio", "testo": "Verifica capitolo 14, L'Italia degli Stati regionali (pag. 370-384)", "nota": "Escluse Cola di Rienzo (pag. 379) e il box di educazione civica di pag. 381.", "sessione": "storia-c14-verifica-370-384" },
     { "id": "2026-11-19-storia-interrogazione", "consegna": "2026-11-19", "materia": "Storia", "tipo": "studio", "testo": "Interrogazione di recupero sul capitolo 14, L'Italia degli Stati regionali (pag. 370-384)", "nota": "Ripassare bene il Ducato di Savoia (pag. 378). Escluso il box di educazione civica di pag. 381.", "sessione": "storia-c14-interrogazione-370-384" },
 
@@ -57,9 +56,24 @@
     { "id": "2026-12-01-francese-esercizi", "consegna": "2026-12-01", "materia": "Francese", "tipo": "scritto", "testo": "Esercizi pag. 95 n. 2 e pag. 177 n. 1" },
 
     { "id": "2026-12-02-scienze-verifica", "consegna": "2026-12-02", "materia": "Scienze", "tipo": "studio", "testo": "Verifica di scienze sull'unità 1, dall'atomo ai legami chimici" },
+    { "id": "2026-12-02-geometria", "consegna": "2026-12-02", "materia": "Geometria", "tipo": "scritto", "testo": "Problemi pag. 268 n. 140 e 141" },
 
     { "id": "2026-12-03-arte-verifica", "consegna": "2026-12-03", "materia": "Arte", "tipo": "studio", "testo": "Verifica di storia dell'arte: paleocristiano, bizantino, romanico", "nota": "Paleocristiano: pag. 102 primi due paragrafi e i simboli (documento su Classroom), soprattutto acrostico e monogramma, pavone, pellicano, colomba. Bizantino: riconoscere dentro e fuori Mausoleo di Galla Placidia, Sant'Apollinare, San Vitale; spiegare perché fuori sono povere e dentro ricche, perché tutto diventa bidimensionale, la differenza tra il mausoleo e le due basiliche. Romanico: pag. 124 tutta, 126 (la 125 aiuta a capire); riconoscere dentro e fuori Sant'Ambrogio a Milano, San Geminiano a Modena, San Marco a Venezia; a cosa servono le figure; descrivere e confrontare Adamo ed Eva di Wiligelmo e la Deposizione di Antelami." },
     { "id": "2026-12-03-arte-disegni", "consegna": "2026-12-03", "materia": "Arte", "tipo": "pratica", "testo": "Esercitarsi a disegnare basilica paleocristiana e cattedrale romanica con i nomi delle parti", "nota": "Anche le tipologie di facciata romanica, come sul quaderno." },
-    { "id": "2026-12-03-storia-studio", "consegna": "2026-12-03", "materia": "Storia", "tipo": "studio", "testo": "Studiare fino a pag. 14 del volume di seconda", "nota": "Portare solo ed esclusivamente il volume di seconda." }
+    { "id": "2026-12-03-storia-studio", "consegna": "2026-12-03", "materia": "Storia", "tipo": "studio", "testo": "Studiare fino a pag. 14 del volume di seconda", "nota": "Portare solo ed esclusivamente il volume di seconda." },
+
+    { "id": "2026-12-04-tecnologia-impianti", "consegna": "2026-12-04", "materia": "Tecnologia", "tipo": "studio", "testo": "Studiare l'impianto elettrico e del gas da pag. 175 a pag. 178" },
+    { "id": "2026-12-04-tecnologia-questionario", "consegna": "2026-12-04", "materia": "Tecnologia", "tipo": "scritto", "testo": "Rispondere alle ultime domande del questionario, dalla 11 alla 19" },
+    { "id": "2026-12-04-tecnologia-solidi", "consegna": "2026-12-04", "materia": "Tecnologia", "tipo": "pratica", "testo": "Finire piramide e prisma a base pentagonale" },
+    { "id": "2026-12-04-musica-canzoni", "consegna": "2026-12-04", "materia": "Musica", "tipo": "scritto", "testo": "Cercare altre canzoni sull'11 settembre 2001 e fare la tabella come in classe", "nota": "Nella tabella: il punto esatto della canzone (minuti dall'inizio), le tue emozioni in quel punto, la traduzione in italiano del testo con sottolineata la frase di quel punto, come fa la musica a darti quell'emozione." },
+    { "id": "2026-12-04-grammatica", "consegna": "2026-12-04", "materia": "Grammatica", "tipo": "scritto", "testo": "Volume di sintassi: pag. 33 n. 1, pag. 34 n. 5 e 6, pag. 35 n. 7 e 8, pag. 40 n. 4" },
+
+    { "id": "2026-12-09-geometria-verifica", "consegna": "2026-12-09", "materia": "Geometria", "tipo": "studio", "testo": "Verifica di geometria sull'unità 7B, i triangoli" },
+
+    { "id": "2026-12-10-geografia-interrogazione", "consegna": "2026-12-10", "materia": "Geografia", "tipo": "studio", "testo": "Interrogazione su Spagna e Portogallo" },
+    { "id": "2026-12-10-geografia-copertina", "consegna": "2026-12-10", "materia": "Geografia", "tipo": "pratica", "testo": "Preparare la copertina della regione atlantica con le bandiere e i nomi degli Stati" },
+
+    { "id": "2026-12-11-tecnologia-verifica", "consegna": "2026-12-11", "materia": "Tecnologia", "tipo": "studio", "testo": "Verifica di teoria sugli impianti di un edificio (pag. 173-178 e questionario)" },
+    { "id": "2026-12-11-tecnologia-solidi", "consegna": "2026-12-11", "materia": "Tecnologia", "tipo": "pratica", "testo": "Preparare tutti i solidi per la valutazione", "nota": "Parallelepipedo, piramide quadrata, piramide e prisma triangolare, piramide e prisma esagonale, piramide e prisma pentagonale." }
   ]
 }
