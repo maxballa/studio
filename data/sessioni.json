@@ -1227,6 +1227,235 @@
           "pag": "382"
         }
       ]
+    },
+    {
+      "id": "scienze-u1-verifica-5-22",
+      "data": "2026-12-02",
+      "materia": "scienze",
+      "titolo": "Verifica: dall'atomo ai legami chimici",
+      "dove": "Unità 1, pagine 5-22",
+      "pezzi": [
+        {
+          "titolo": "Che cos'è l'atomo",
+          "dove": "Pagine 5 e 6",
+          "minuti": 8,
+          "anteprima": "Guarda il disegno a pagina 6: quali tre particelle formano l'atomo?",
+          "parole": [
+            "atomo",
+            "nucleo",
+            "elettroni"
+          ],
+          "domande": [
+            {
+              "d": "Che cos'è l'atomo?",
+              "r": "È la più piccola particella di un elemento che ne conserva le proprietà."
+            },
+            {
+              "d": "Com'è fatto un atomo?",
+              "r": "Ha un nucleo con protoni (carica +) e neutroni (senza carica), e intorno gli elettroni (carica -); se gli elettroni sono tanti quanti i protoni, l'atomo è neutro."
+            },
+            {
+              "d": "Perché i protoni nel nucleo non si respingono?",
+              "r": "Li tiene uniti la forza nucleare forte, che è più intensa della forza elettrica."
+            }
+          ]
+        },
+        {
+          "titolo": "Numero atomico, numero di massa, isotopi",
+          "dove": "Pagine 7 e 8",
+          "minuti": 7,
+          "anteprima": "Guarda la formula A = Z + N a pagina 7: che cosa vogliono dire le tre lettere?",
+          "parole": [
+            "Z",
+            "A",
+            "isotopi"
+          ],
+          "domande": [
+            {
+              "d": "Che cosa indica il numero atomico Z?",
+              "r": "Il numero di protoni nel nucleo, che identifica l'elemento."
+            },
+            {
+              "d": "Come si calcola il numero di massa A?",
+              "r": "A = Z + N, cioè protoni più neutroni."
+            },
+            {
+              "d": "Che cosa sono gli isotopi?",
+              "r": "Atomi dello stesso elemento con gli stessi protoni ma un numero diverso di neutroni, come prozio, deuterio e trizio."
+            }
+          ]
+        },
+        {
+          "titolo": "Gli elettroni e la regola dell'ottetto",
+          "dove": "Pagine 10 e 11",
+          "minuti": 8,
+          "anteprima": "Guarda i disegni dei gusci a pagina 10: quanti elettroni ci sono nel primo guscio?",
+          "parole": [
+            "gusci",
+            "ottetto",
+            "valenza"
+          ],
+          "domande": [
+            {
+              "d": "Come si dispongono gli elettroni?",
+              "r": "In gusci intorno al nucleo: il primo ne tiene al massimo 2, il secondo e il terzo al massimo 8."
+            },
+            {
+              "d": "Che cosa dice la regola dell'ottetto?",
+              "r": "Un atomo è stabile con 8 elettroni nel guscio esterno, e per arrivarci ne acquista o ne perde; l'elio è stabile con 2."
+            },
+            {
+              "d": "A cosa servono i simboli di Lewis?",
+              "r": "Mostrano con dei puntini gli elettroni di valenza, cioè quelli del guscio più esterno."
+            }
+          ]
+        },
+        {
+          "titolo": "La tavola periodica e gli ioni",
+          "dove": "Pagine 13-17",
+          "minuti": 8,
+          "anteprima": "Guarda la tavola periodica a pagine 14 e 15: che cosa vogliono dire i colori?",
+          "parole": [
+            "periodi",
+            "gruppi",
+            "ione"
+          ],
+          "domande": [
+            {
+              "d": "Com'è ordinata la tavola periodica?",
+              "r": "Per numero atomico, in 7 righe (periodi) e 18 colonne (gruppi); gli elementi dello stesso gruppo hanno gli stessi elettroni di valenza e proprietà simili."
+            },
+            {
+              "d": "Che differenza c'è tra metalli, non metalli e gas nobili?",
+              "r": "I metalli cedono elettroni, i non metalli li acquistano, i gas nobili sono già stabili e non fanno né l'una né l'altra cosa."
+            },
+            {
+              "d": "Che cos'è uno ione?",
+              "r": "Un atomo che ha perso elettroni (ione positivo, come Na+) o ne ha acquistati (ione negativo, come Cl-)."
+            }
+          ]
+        },
+        {
+          "titolo": "I legami chimici",
+          "dove": "Pagine 19-22",
+          "minuti": 8,
+          "anteprima": "Guarda il disegno a pagina 19: che cosa fanno sodio e cloro, e che cosa fanno ossigeno e idrogeno?",
+          "parole": [
+            "ionico",
+            "covalente",
+            "metallico"
+          ],
+          "domande": [
+            {
+              "d": "Che cos'è il legame ionico?",
+              "r": "È l'attrazione tra uno ione positivo e uno negativo: un atomo cede elettroni e l'altro li acquista, come sodio e cloro nel sale da cucina (NaCl)."
+            },
+            {
+              "d": "Che cos'è il legame covalente?",
+              "r": "Gli atomi mettono in comune alcuni elettroni; si indica con una lineetta (F-F) e può essere doppio (O=O) o triplo (N≡N) se condividono 2 o 3 coppie."
+            },
+            {
+              "d": "Che cos'è il legame metallico?",
+              "r": "Gli elettroni di valenza si muovono liberi tra gli ioni positivi del metallo; per questo i metalli conducono corrente e calore."
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "tipo": "scelta",
+          "d": "Quali particelle stanno nel nucleo?",
+          "opzioni": [
+            "Protoni e neutroni",
+            "Protoni ed elettroni",
+            "Solo elettroni",
+            "Neutroni ed elettroni"
+          ],
+          "giusta": 0,
+          "pag": "6"
+        },
+        {
+          "tipo": "vf",
+          "d": "Gli elettroni hanno carica positiva.",
+          "giusta": false,
+          "spiega": "Gli elettroni hanno carica negativa; la carica positiva è dei protoni.",
+          "pag": "6"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Il carbonio ha Z = 6 e 6 neutroni. Qual è il numero di massa A?",
+          "opzioni": [
+            "6",
+            "12",
+            "18",
+            "3"
+          ],
+          "giusta": 1,
+          "pag": "7"
+        },
+        {
+          "tipo": "vf",
+          "d": "Deuterio e trizio sono isotopi dell'idrogeno.",
+          "giusta": true,
+          "spiega": "Hanno 1 protone come l'idrogeno, ma un numero diverso di neutroni.",
+          "pag": "8"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Quanti elettroni può contenere al massimo il primo guscio?",
+          "opzioni": [
+            "2",
+            "8",
+            "18",
+            "1"
+          ],
+          "giusta": 0,
+          "pag": "10"
+        },
+        {
+          "tipo": "vf",
+          "d": "Gli elementi dello stesso gruppo hanno lo stesso numero di elettroni di valenza.",
+          "giusta": true,
+          "spiega": "Per questo hanno proprietà chimiche simili.",
+          "pag": "13"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Il sodio perde il suo elettrone esterno. Che cosa diventa?",
+          "opzioni": [
+            "Uno ione positivo, Na+",
+            "Uno ione negativo, Na-",
+            "Un gas nobile",
+            "Un atomo neutro"
+          ],
+          "giusta": 0,
+          "pag": "16"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Nella molecola d'acqua gli atomi mettono in comune gli elettroni. Che legame è?",
+          "opzioni": [
+            "Covalente",
+            "Ionico",
+            "Metallico",
+            "Legame idrogeno"
+          ],
+          "giusta": 0,
+          "pag": "19"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Nella molecola di azoto (N≡N) che legame c'è?",
+          "opzioni": [
+            "Covalente triplo",
+            "Covalente doppio",
+            "Ionico",
+            "Metallico"
+          ],
+          "giusta": 0,
+          "pag": "21"
+        }
+      ]
     }
   ]
 }
