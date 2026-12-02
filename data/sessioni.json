@@ -1456,6 +1456,247 @@
           "pag": "21"
         }
       ]
+    },
+    {
+      "id": "arte-verifica-paleo-biz-romanico",
+      "data": "2026-12-03",
+      "materia": "arte",
+      "titolo": "Verifica: paleocristiano, bizantino, romanico",
+      "dove": "Pagine 102-111, 124-126, 132-133, 139, 146 e documento di Classroom sui simboli",
+      "pezzi": [
+        {
+          "titolo": "Paleocristiano: la basilica e i simboli",
+          "dove": "Pagina 102 (primo paragrafo), 103, 104, 107 e documento di Classroom \"Gesù nell'arte paleocristiana\"",
+          "minuti": 8,
+          "anteprima": "Guarda la pianta della basilica a pagina 104 e i simboli a pagina 107: perché i primi cristiani disegnavano pesci e colombe?",
+          "parole": [
+            "basilica",
+            "simbolo",
+            "monogramma"
+          ],
+          "domande": [
+            {
+              "d": "Parlami della basilica paleocristiana: com'è fatta?",
+              "r": "È a pianta rettangolare, divisa da file di colonne in navata centrale e navatelle, tagliata dal transetto, con l'abside e l'altare in fondo."
+            },
+            {
+              "d": "Parlami del pesce e del Chi Rho.",
+              "r": "Il pesce (ichthýs) è l'acrostico di \"Gesù Cristo Figlio di Dio Salvatore\" ed era un segno segreto di riconoscimento; il Chi Rho è il monogramma fatto dalle prime due lettere greche del nome di Cristo, X e P."
+            },
+            {
+              "d": "Cosa significano il pavone, il pellicano e la colomba?",
+              "r": "Il pavone è resurrezione e immortalità, il pellicano è il sacrificio di Cristo che dà tutto se stesso, la colomba è lo Spirito Santo o l'anima (con l'ulivo la pace)."
+            }
+          ]
+        },
+        {
+          "titolo": "Bizantino: il Mausoleo di Galla Placidia",
+          "dove": "Pagina 102 (arte bizantina), 103, 108 e 109 (senza il riquadro \"Tetti di stelle\")",
+          "minuti": 8,
+          "anteprima": "Guarda il Mausoleo fuori (pagina 109) e dentro (pagina 108): che differenza noti?",
+          "parole": [
+            "mosaici dorati",
+            "mattoni",
+            "cielo stellato"
+          ],
+          "domande": [
+            {
+              "d": "Parlami dell'arte bizantina.",
+              "r": "Viene da Bisanzio e arriva a Ravenna: i mosaici dorati rivestono le superfici interne e le immagini non hanno più né realismo né volume."
+            },
+            {
+              "d": "Com'è il Mausoleo di Galla Placidia fuori e dentro?",
+              "r": "Fuori è una semplice struttura in mattoni a croce, dentro volte e cupola sono coperte di mosaici, con un cielo blu di stelle dorate e una croce al centro."
+            },
+            {
+              "d": "In cosa i mosaici del Mausoleo sono diversi da quelli delle due basiliche?",
+              "r": "Ricordano ancora la pittura romana: corpi in pose naturali, spazio profondo, scena realistica."
+            }
+          ]
+        },
+        {
+          "titolo": "Bizantino: Sant'Apollinare Nuovo e San Vitale",
+          "dove": "Pagine 110 e 111",
+          "minuti": 8,
+          "anteprima": "Guarda le processioni di santi a pagina 110 e la pianta di San Vitale a pagina 111: che forma ha?",
+          "parole": [
+            "sfondo d'oro",
+            "bidimensionale",
+            "ottagonale"
+          ],
+          "domande": [
+            {
+              "d": "Parlami di Sant'Apollinare Nuovo.",
+              "r": "Ha la forma di basilica paleocristiana con tre navate e una grande abside; sulle pareti della navata due processioni vanno verso l'altare, 22 vergini a sinistra e 26 martiri a destra."
+            },
+            {
+              "d": "Perché nei mosaici bizantini tutto diventa bidimensionale?",
+              "r": "Lo sfondo d'oro rappresenta uno spazio divino e non terreno: le figure hanno pose rigide e ripetitive, senza chiaroscuro e senza profondità."
+            },
+            {
+              "d": "Perché San Vitale è povera fuori e ricca dentro?",
+              "r": "L'esterno pesante di semplici mattoni rappresenta il corpo e la natura terrena, l'interno leggero e coperto di mosaici la perfezione dell'anima."
+            }
+          ]
+        },
+        {
+          "titolo": "Romanico: cattedrali, facciate e San Marco",
+          "dove": "Pagine 124, 125 (aiuta a capire), 126 e 139",
+          "minuti": 8,
+          "anteprima": "Guarda le due facciate a pagina 126 (a salienti e a capanna): cosa cambia nella forma del tetto?",
+          "parole": [
+            "cattedrale",
+            "volta a crociera",
+            "facciata"
+          ],
+          "domande": [
+            {
+              "d": "Parlami dell'arte romanica.",
+              "r": "Nasce nei secoli XI e XII, quando rinascono le città e la cattedrale ne diventa il punto più alto; è semplice ma maestosa e si ispira alla robustezza dell'architettura romana."
+            },
+            {
+              "d": "Quali tipi di facciata romanica conosci?",
+              "r": "A capanna, con due spioventi continui, tipica del romanico lombardo (Sant'Ambrogio); a salienti, con gli spioventi laterali più bassi, tipica del romanico emiliano e pugliese (San Geminiano)."
+            },
+            {
+              "d": "Parlami di San Marco a Venezia.",
+              "r": "Ha pianta a croce greca, cinque cupole al posto delle volte a crociera e interni di mosaici dorati, elementi bizantini; del romanico ha i mattoni a vista e gli archi a tutto sesto."
+            }
+          ]
+        },
+        {
+          "titolo": "Scultura romanica: Wiligelmo e Antelami",
+          "dove": "Pagine 132 e 133, con la scultura di pagina 125 e la mappa di pagina 146",
+          "minuti": 8,
+          "anteprima": "Metti vicine la Genesi di Wiligelmo (pagina 132) e la Deposizione di Antelami (pagina 133): quale ti sembra più ordinata?",
+          "parole": [
+            "Bibbia di pietra",
+            "figure tozze",
+            "equilibrio"
+          ],
+          "domande": [
+            {
+              "d": "Che funzione hanno le figure nel romanico?",
+              "r": "Istruire i fedeli con le immagini: le storie sacre sono facili da capire anche per chi non sa leggere, una \"Bibbia di pietra\"."
+            },
+            {
+              "d": "Parlami di Adamo ed Eva di Wiligelmo.",
+              "r": "Sono bassorilievi delle Storie della Genesi sulla facciata del Duomo di Modena: figure tozze, rigide e stilizzate, senza ambiente né personaggi secondari, da leggere da sinistra a destra come un fumetto."
+            },
+            {
+              "d": "In cosa la Deposizione di Antelami è diversa da Wiligelmo?",
+              "r": "È più ordinata: composizione simmetrica con Cristo al centro, panneggi con pieghe profonde di influenza classica e ricerca di equilibrio; le figure restano tozze e Cristo è più grande degli altri."
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "tipo": "scelta",
+          "d": "Le immagini paleocristiane hanno un significato:",
+          "opzioni": [
+            "Simbolico",
+            "Descrittivo",
+            "Comico",
+            "Nessun significato"
+          ],
+          "giusta": 0,
+          "pag": "103"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Il Chi Rho è:",
+          "opzioni": [
+            "Il monogramma con le prime due lettere greche del nome di Cristo",
+            "La prima e l'ultima lettera dell'alfabeto greco",
+            "Un pesce stilizzato",
+            "Una finestra rotonda"
+          ],
+          "giusta": 0,
+          "pag": "documento Classroom"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Il pellicano rappresenta:",
+          "opzioni": [
+            "Il sacrificio di Cristo che dà tutto se stesso",
+            "La pace",
+            "Lo Spirito Santo",
+            "La Chiesa"
+          ],
+          "giusta": 0,
+          "pag": "documento Classroom"
+        },
+        {
+          "tipo": "vf",
+          "d": "Nell'arte bizantina le figure hanno volume e sono realistiche.",
+          "giusta": false,
+          "spiega": "Le immagini non hanno più né realismo né volume: sono bidimensionali.",
+          "pag": "102"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Nella cupola del Mausoleo di Galla Placidia c'è:",
+          "opzioni": [
+            "Un cielo blu con stelle dorate e una croce",
+            "Cristo Pantocratore",
+            "Una processione di martiri",
+            "Un cielo d'oro senza stelle"
+          ],
+          "giusta": 0,
+          "pag": "109"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Sulle pareti della navata di Sant'Apollinare Nuovo ci sono:",
+          "opzioni": [
+            "Due processioni di santi",
+            "Le storie della Genesi",
+            "Un cielo stellato",
+            "I quattro evangelisti"
+          ],
+          "giusta": 0,
+          "pag": "110"
+        },
+        {
+          "tipo": "vf",
+          "d": "La Basilica di San Vitale ha una pianta ottagonale.",
+          "giusta": true,
+          "spiega": "L'interno è uno spazio a pianta ottagonale circondato da esedre, come i petali di un fiore.",
+          "pag": "111"
+        },
+        {
+          "tipo": "scelta",
+          "d": "La facciata a capanna, come quella di Sant'Ambrogio, ha:",
+          "opzioni": [
+            "Due spioventi continui",
+            "Spioventi laterali più bassi di quelli centrali",
+            "Cinque cupole",
+            "Un loggiato su 4 livelli"
+          ],
+          "giusta": 0,
+          "pag": "126"
+        },
+        {
+          "tipo": "vf",
+          "d": "La Basilica di San Marco è coperta da volte a crociera.",
+          "giusta": false,
+          "spiega": "Non ci sono volte a crociera ma cinque cupole semisferiche.",
+          "pag": "139"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Le Storie della Genesi di Wiligelmo sono una \"Bibbia di pietra\" perché:",
+          "opzioni": [
+            "Anche chi non sapeva leggere conosceva le storie sacre",
+            "Erano scritte in latino",
+            "Erano dentro un libro di pietra",
+            "Erano dipinte d'oro"
+          ],
+          "giusta": 0,
+          "pag": "132"
+        }
+      ]
     }
   ]
 }
