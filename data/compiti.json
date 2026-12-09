@@ -73,7 +73,7 @@
 
     { "id": "2026-12-09-geometria-verifica", "consegna": "2026-12-09", "materia": "Geometria", "tipo": "studio", "testo": "Verifica di geometria sull'unità 7B, i triangoli" },
 
-    { "id": "2026-12-10-geografia-interrogazione", "consegna": "2026-12-10", "materia": "Geografia", "tipo": "studio", "testo": "Interrogazione su Spagna e Portogallo" },
+    { "id": "2026-12-10-geografia-interrogazione", "consegna": "2026-12-10", "materia": "Geografia", "tipo": "studio", "testo": "Interrogazione su Spagna e Portogallo", "sessione": "geografia-spagna-portogallo-interrogazione" },
     { "id": "2026-12-10-geografia-copertina", "consegna": "2026-12-10", "materia": "Geografia", "tipo": "pratica", "testo": "Preparare la copertina della regione atlantica con le bandiere e i nomi degli Stati" },
     { "id": "2026-12-10-aritmetica-esercizi", "consegna": "2026-12-10", "materia": "Aritmetica", "tipo": "scritto", "testo": "Esercizi pag. A419 n. 306 e 307, pag. A420 n. 316, 317 e 318" },
     { "id": "2026-12-10-aritmetica-riepilogo", "consegna": "2026-12-10", "materia": "Aritmetica", "tipo": "scritto", "testo": "Esercizi di riepilogo pag. A435 n. 1, 2, 5, 6, 11 e 14" },
@@ -86,7 +86,7 @@
     { "id": "2026-12-11-grammatica", "consegna": "2026-12-11", "materia": "Grammatica", "tipo": "scritto", "testo": "Esercizi pag. 35 n. 9, 10 e 12", "nota": "Sul registro è segnato dall'insegnante di sostegno." },
     { "id": "2026-12-11-musica-canzoni", "consegna": "2026-12-11", "materia": "Musica", "tipo": "scritto", "testo": "Cercare altre canzoni sull'11 settembre 2001 e fare la tabella come in classe", "nota": "Di nuovo sul registro per venerdì 11. Nella tabella: il punto esatto della canzone (minuti dall'inizio), le tue emozioni in quel punto, la traduzione in italiano del testo con sottolineata la frase di quel punto, come fa la musica a darti quell'emozione." },
     { "id": "2026-12-11-antologia-libro", "consegna": "2026-12-11", "materia": "Antologia", "tipo": "pratica", "testo": "Portare il libro di antologia" },
-    { "id": "2026-12-11-geografia-interrogazione", "consegna": "2026-12-11", "materia": "Geografia", "tipo": "studio", "testo": "Continuano le interrogazioni di geografia su Spagna e Portogallo", "nota": "Sul registro è segnato venerdì 11 alle 13, ma il venerdì non c'è geografia." },
+    { "id": "2026-12-11-geografia-interrogazione", "consegna": "2026-12-11", "materia": "Geografia", "tipo": "studio", "testo": "Continuano le interrogazioni di geografia su Spagna e Portogallo", "nota": "Sul registro è segnato venerdì 11 alle 13, ma il venerdì non c'è geografia.", "sessione": "geografia-spagna-portogallo-interrogazione" },
 
     { "id": "2026-12-14-inglese-test", "consegna": "2026-12-14", "materia": "Inglese", "tipo": "studio", "testo": "Test sull'unità 2: Simple Past di be e have, there was/were, espressioni di tempo passato e lessico (pag. 26-27)" },
     { "id": "2026-12-14-scienze", "consegna": "2026-12-14", "materia": "Scienze", "tipo": "studio", "testo": "Leggere da pag. 33 a pag. 37" },

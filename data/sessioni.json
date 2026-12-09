@@ -1697,6 +1697,235 @@
           "pag": "132"
         }
       ]
+    },
+    {
+      "id": "geografia-spagna-portogallo-interrogazione",
+      "data": "2026-12-10",
+      "materia": "geografia",
+      "titolo": "Interrogazione: Spagna e Portogallo",
+      "dove": "Pagine 46-51, 54, 55 e 57",
+      "pezzi": [
+        {
+          "titolo": "Spagna: territorio e clima",
+          "dove": "Pagine 46 e 47",
+          "minuti": 8,
+          "anteprima": "Guarda la carta di pagina 46: dove sono i Pirenei, la Meseta, le Baleari e le Canarie?",
+          "parole": [
+            "Comunità Autonome",
+            "Meseta",
+            "Canarie"
+          ],
+          "domande": [
+            {
+              "d": "Parlami del territorio della Spagna.",
+              "r": "È soprattutto montuoso: Cordigliera Cantabrica a nord-ovest, Pirenei a nord-est, Sierra Nevada a sud e al centro l'altopiano della Meseta; comprende anche le Baleari, le Canarie, Llívia, Ceuta e Melilla."
+            },
+            {
+              "d": "Com'è governata la Spagna?",
+              "r": "È una monarchia costituzionale con il re Filippo VI, un Parlamento e un governo centrale, ed è divisa in 17 Comunità Autonome, istituite nel 1983 per tutelare le diversità del Paese."
+            },
+            {
+              "d": "Parlami del clima della Spagna.",
+              "r": "È molto vario: atlantico e piovoso in Galizia, mediterraneo e arido in Andalusia, freddo con la neve d'inverno nei Pirenei, in Val d'Aran."
+            }
+          ]
+        },
+        {
+          "titolo": "Spagna: la storia",
+          "dove": "Pagine 48 e 49",
+          "minuti": 8,
+          "anteprima": "Guarda la linea del tempo in fondo alle pagine 48 e 49: quali date ti sembrano più importanti?",
+          "parole": [
+            "al-Andalus",
+            "1492",
+            "Franco"
+          ],
+          "domande": [
+            {
+              "d": "Parlami della Spagna dai Romani agli arabi.",
+              "r": "I Romani la governarono dal III secolo a.C. al V d.C. e costruirono l'acquedotto di Segovia e il teatro di Mérida; nel 711 arrivarono gli arabi con il regno di al-Andalus; Córdoba fu riconquistata nel 1236 e Granada nel 1492."
+            },
+            {
+              "d": "Perché il 1492 è una data chiave per la Spagna?",
+              "r": "Ferdinando d'Aragona e Isabella di Castiglia sconfissero gli arabi, cacciarono i non cattolici e finanziarono il viaggio di Colombo: la Spagna fu riunificata e cominciò la conquista dell'America."
+            },
+            {
+              "d": "Parlami della dittatura di Franco e della Spagna di oggi.",
+              "r": "Dopo la guerra civile (1936-1939) Franco governò da dittatore fino al 1975, senza libertà e con lo spagnolo unica lingua; nel 1978 arrivò la Costituzione con le autonomie locali; baschi e catalani vogliono ancora l'indipendenza (referendum catalano del 2017, non riconosciuto)."
+            }
+          ]
+        },
+        {
+          "titolo": "Spagna: popolazione, città e lingue",
+          "dove": "Pagine 50 e 51",
+          "minuti": 8,
+          "anteprima": "Guarda la carta delle lingue a pagina 51: come si dice \"Buongiorno\" nelle diverse parti della Spagna?",
+          "parole": [
+            "coste",
+            "flamenco",
+            "castigliano"
+          ],
+          "domande": [
+            {
+              "d": "Parlami della popolazione spagnola.",
+              "r": "Ha più di 48 milioni di abitanti, ma la densità è bassa perché il territorio è grande; la gente vive soprattutto sulle coste e nelle città; la vita media è alta, i figli sono pochi e la popolazione è cresciuta con l'immigrazione."
+            },
+            {
+              "d": "Parlami delle città della Spagna.",
+              "r": "Le più grandi sono Madrid e Barcellona; poi Valencia, Siviglia (flamenco e corrida), Saragozza e Málaga; ci sono molte piccole città antiche come Santiago de Compostela, Salamanca e Palma di Maiorca."
+            },
+            {
+              "d": "Quali sono le lingue ufficiali della Spagna?",
+              "r": "Il castigliano, parlato in tutta la Spagna, e poi catalano, basco, galiziano e aranese; il basco è l'unica non neolatina."
+            }
+          ]
+        },
+        {
+          "titolo": "Portogallo: territorio, clima e storia",
+          "dove": "Pagine 54 e 55",
+          "minuti": 8,
+          "anteprima": "Guarda la carta di pagina 54: dove sono Lisbona, Porto, le Azzorre e Madera?",
+          "parole": [
+            "Oceano Atlantico",
+            "Enrico il Navigatore",
+            "garofani"
+          ],
+          "domande": [
+            {
+              "d": "Parlami del territorio e del clima del Portogallo.",
+              "r": "È affacciato sull'Oceano Atlantico, dove sfociano Minho, Douro, Tejo, Mondego e Sado; è una Repubblica con 18 distretti e le regioni autonome di Azzorre e Madera; il clima è atlantico al nord e mediterraneo in Alentejo e Algarve."
+            },
+            {
+              "d": "Parlami dell'impero portoghese.",
+              "r": "Il Portogallo divenne Stato autonomo nell'XI secolo; nel XV secolo Enrico il Navigatore avviò le esplorazioni; Cabral scoprì il Brasile e i portoghesi colonizzarono Angola e Mozambico; nel 1822 persero il Brasile."
+            },
+            {
+              "d": "Parlami di Salazar e della Rivoluzione dei garofani.",
+              "r": "Dal 1932 Salazar governò con un regime fascista; nel 1974 i militari, appoggiati dal popolo, fecero un colpo di Stato non violento con i garofani nei fucili; nel 1976 arrivò la nuova Costituzione e nel 1986 l'ingresso nella CEE."
+            }
+          ]
+        },
+        {
+          "titolo": "Portogallo: popolazione, fado ed economia",
+          "dove": "Pagine 55 e 57",
+          "minuti": 8,
+          "anteprima": "Guarda la foto del fado a pagina 55 e della quercia da sughero a pagina 57: cosa ti fanno pensare?",
+          "parole": [
+            "fado",
+            "sughero",
+            "rinnovabili"
+          ],
+          "domande": [
+            {
+              "d": "Parlami della popolazione del Portogallo.",
+              "r": "Ha circa 10,4 milioni di abitanti, che vivono soprattutto sulle coste, vicino a Lisbona e Porto; i paesi dell'interno si svuotano e invecchiano; il 68% è cattolico."
+            },
+            {
+              "d": "Che cos'è il fado?",
+              "r": "È un canto triste nato nelle periferie di Lisbona; il nome viene dal latino fatum, \"destino\"; è accompagnato dalla chitarra portoghese ed è patrimonio dell'UNESCO dal 2011."
+            },
+            {
+              "d": "Parlami dell'economia del Portogallo.",
+              "r": "Si regge su agricoltura (vino della valle del Douro, sughero, ulivi) e turismo (Azzorre e Algarve); l'industria è poco sviluppata; l'energia da fonti rinnovabili è passata dal 19,2% del 2004 al 28,1% del 2017."
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "tipo": "scelta",
+          "d": "In quante Comunità Autonome è divisa la Spagna?",
+          "opzioni": [
+            "15",
+            "17",
+            "18",
+            "20"
+          ],
+          "giusta": 1,
+          "pag": "46"
+        },
+        {
+          "tipo": "scelta",
+          "d": "In che anno gli arabi occuparono la Spagna?",
+          "opzioni": [
+            "476",
+            "711",
+            "1236",
+            "1492"
+          ],
+          "giusta": 1,
+          "pag": "48"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Chi finanziò il viaggio di Cristoforo Colombo?",
+          "opzioni": [
+            "Francisco Franco",
+            "Ferdinando d'Aragona e Isabella di Castiglia",
+            "Il re Filippo VI",
+            "Enrico il Navigatore"
+          ],
+          "giusta": 1,
+          "pag": "48"
+        },
+        {
+          "tipo": "vf",
+          "d": "Durante la dittatura di Franco si potevano parlare liberamente il catalano e il basco.",
+          "giusta": false,
+          "spiega": "Lo spagnolo era l'unica lingua riconosciuta.",
+          "pag": "49"
+        },
+        {
+          "tipo": "vf",
+          "d": "Il flamenco è nato nel Nord della Spagna.",
+          "giusta": false,
+          "spiega": "La sua origine si deve ai nomadi del Sud della Spagna.",
+          "pag": "50"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Quale lingua parlata in Spagna non è neolatina?",
+          "opzioni": [
+            "Catalano",
+            "Galiziano",
+            "Basco",
+            "Aranese"
+          ],
+          "giusta": 2,
+          "pag": "51"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Che forma di governo ha il Portogallo?",
+          "opzioni": [
+            "Monarchia costituzionale",
+            "Repubblica",
+            "Dittatura",
+            "Monarchia assoluta"
+          ],
+          "giusta": 1,
+          "pag": "54"
+        },
+        {
+          "tipo": "vf",
+          "d": "La Rivoluzione dei garofani del 1974 fu un colpo di Stato non violento.",
+          "giusta": true,
+          "spiega": "I militari misero dei garofani nei fucili come segno della volontà di non sparare.",
+          "pag": "55"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Qual è la produzione agricola principale del Portogallo?",
+          "opzioni": [
+            "Il grano",
+            "La viticoltura",
+            "Il riso",
+            "Il cotone"
+          ],
+          "giusta": 1,
+          "pag": "57"
+        }
+      ]
     }
   ]
 }
