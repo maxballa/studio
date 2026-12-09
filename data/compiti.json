@@ -82,6 +82,26 @@
     { "id": "2026-12-11-tecnologia-solidi", "consegna": "2026-12-11", "materia": "Tecnologia", "tipo": "pratica", "testo": "Preparare tutti i solidi per la valutazione", "nota": "Parallelepipedo, piramide quadrata, piramide e prisma triangolare, piramide e prisma esagonale, piramide e prisma pentagonale." },
     { "id": "2026-12-11-francese-interrogazione", "consegna": "2026-12-11", "materia": "Francese", "tipo": "studio", "testo": "Interrogazione sul dialogo e sul lessico dell'unità 6", "nota": "Si comincia venerdì 11. Le ragazze studiano le parti di Chloé, Louise e la passante." },
     { "id": "2026-12-11-francese-communication", "consegna": "2026-12-11", "materia": "Francese", "tipo": "studio", "testo": "\"Communication\" pag. 96: ascoltare, copiare, tradurre e studiare" },
-    { "id": "2026-12-11-francese-esercizi", "consegna": "2026-12-11", "materia": "Francese", "tipo": "scritto", "testo": "Esercizi pag. 97 n. 3, 4, 5 e 6" }
+    { "id": "2026-12-11-francese-esercizi", "consegna": "2026-12-11", "materia": "Francese", "tipo": "scritto", "testo": "Esercizi pag. 97 n. 3, 4, 5 e 6" },
+    { "id": "2026-12-11-grammatica", "consegna": "2026-12-11", "materia": "Grammatica", "tipo": "scritto", "testo": "Esercizi pag. 35 n. 9, 10 e 12", "nota": "Sul registro è segnato dall'insegnante di sostegno." },
+    { "id": "2026-12-11-musica-canzoni", "consegna": "2026-12-11", "materia": "Musica", "tipo": "scritto", "testo": "Cercare altre canzoni sull'11 settembre 2001 e fare la tabella come in classe", "nota": "Di nuovo sul registro per venerdì 11. Nella tabella: il punto esatto della canzone (minuti dall'inizio), le tue emozioni in quel punto, la traduzione in italiano del testo con sottolineata la frase di quel punto, come fa la musica a darti quell'emozione." },
+    { "id": "2026-12-11-antologia-libro", "consegna": "2026-12-11", "materia": "Antologia", "tipo": "pratica", "testo": "Portare il libro di antologia" },
+    { "id": "2026-12-11-geografia-interrogazione", "consegna": "2026-12-11", "materia": "Geografia", "tipo": "studio", "testo": "Continuano le interrogazioni di geografia su Spagna e Portogallo", "nota": "Sul registro è segnato venerdì 11 alle 13, ma il venerdì non c'è geografia." },
+
+    { "id": "2026-12-14-inglese-test", "consegna": "2026-12-14", "materia": "Inglese", "tipo": "studio", "testo": "Test sull'unità 2: Simple Past di be e have, there was/were, espressioni di tempo passato e lessico (pag. 26-27)" },
+    { "id": "2026-12-14-scienze", "consegna": "2026-12-14", "materia": "Scienze", "tipo": "studio", "testo": "Leggere da pag. 33 a pag. 37" },
+
+    { "id": "2026-12-15-approfondimento-verifica", "consegna": "2026-12-15", "materia": "Approfondimento", "tipo": "studio", "testo": "Verifica sul diario: studiare le pagine generali sul libro di antologia (pag. 300-305) e gli appunti" },
+    { "id": "2026-12-15-francese-studio", "consegna": "2026-12-15", "materia": "Francese", "tipo": "studio", "testo": "\"Dans la rue\" e \"communication\" pag. 98: ascoltare, copiare, tradurre e studiare" },
+    { "id": "2026-12-15-francese-esercizi", "consegna": "2026-12-15", "materia": "Francese", "tipo": "scritto", "testo": "Esercizi pag. 99 n. 10, 11, 12 e 13" },
+    { "id": "2026-12-15-francese-interrogazione", "consegna": "2026-12-15", "materia": "Francese", "tipo": "studio", "testo": "Continuano le interrogazioni sul dialogo e sul lessico" },
+
+    { "id": "2026-12-16-antologia-tema", "consegna": "2026-12-16", "materia": "Antologia", "tipo": "studio", "testo": "Tema in classe" },
+
+    { "id": "2026-12-18-tecnologia-scatolina", "consegna": "2026-12-18", "materia": "Tecnologia", "tipo": "pratica", "testo": "Finire la scatolina a piramide a base quadrata, decorarla e metterci un pensierino", "nota": "Schema su Classroom. Decorazioni con disegni natalizi; il pensierino si scambia con i compagni e può essere fatto a mano." },
+    { "id": "2026-12-18-francese-studio", "consegna": "2026-12-18", "materia": "Francese", "tipo": "studio", "testo": "\"Les sports\" e \"communication\" pag. 100: ascoltare, copiare, tradurre e studiare" },
+    { "id": "2026-12-18-francese-esercizi", "consegna": "2026-12-18", "materia": "Francese", "tipo": "scritto", "testo": "Esercizi pag. 101 n. 17, 18, 19, 20 e 21" },
+    { "id": "2026-12-18-francese-interrogazione", "consegna": "2026-12-18", "materia": "Francese", "tipo": "studio", "testo": "Continuano le interrogazioni sul dialogo e sul lessico" },
+    { "id": "2026-12-18-geografia-verifica", "consegna": "2026-12-18", "materia": "Geografia", "tipo": "studio", "testo": "Verifica di geografia sulla Francia", "nota": "Sul registro è segnata venerdì 18 alle 13, ma il venerdì non c'è geografia." }
   ]
 }
