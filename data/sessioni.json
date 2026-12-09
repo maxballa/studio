@@ -1703,30 +1703,30 @@
       "data": "2026-12-10",
       "materia": "geografia",
       "titolo": "Interrogazione: Spagna e Portogallo",
-      "dove": "Pagine 46-51, 54, 55 e 57",
+      "dove": "Pagine 46-57 (senza il riquadro su Andorra di pag. 53)",
       "pezzi": [
         {
-          "titolo": "Spagna: territorio e clima",
-          "dove": "Pagine 46 e 47",
+          "titolo": "Spagna: territorio, clima e lingue",
+          "dove": "Pagine 46, 47 e 51 (le lingue)",
           "minuti": 8,
           "anteprima": "Guarda la carta di pagina 46: dove sono i Pirenei, la Meseta, le Baleari e le Canarie?",
           "parole": [
             "Comunità Autonome",
             "Meseta",
-            "Canarie"
+            "castigliano"
           ],
           "domande": [
             {
-              "d": "Parlami del territorio della Spagna.",
-              "r": "È soprattutto montuoso: Cordigliera Cantabrica a nord-ovest, Pirenei a nord-est, Sierra Nevada a sud e al centro l'altopiano della Meseta; comprende anche le Baleari, le Canarie, Llívia, Ceuta e Melilla."
+              "d": "Parlami del territorio e del clima della Spagna.",
+              "r": "Il territorio è soprattutto montuoso, con la Cordigliera Cantabrica, i Pirenei, la Sierra Nevada e al centro l'altopiano della Meseta; comprende anche Baleari, Canarie, Llívia, Ceuta e Melilla; il clima è atlantico e piovoso in Galizia, mediterraneo e arido in Andalusia, freddo con la neve nei Pirenei."
             },
             {
               "d": "Com'è governata la Spagna?",
               "r": "È una monarchia costituzionale con il re Filippo VI, un Parlamento e un governo centrale, ed è divisa in 17 Comunità Autonome, istituite nel 1983 per tutelare le diversità del Paese."
             },
             {
-              "d": "Parlami del clima della Spagna.",
-              "r": "È molto vario: atlantico e piovoso in Galizia, mediterraneo e arido in Andalusia, freddo con la neve d'inverno nei Pirenei, in Val d'Aran."
+              "d": "Quali sono le lingue ufficiali della Spagna?",
+              "r": "Il castigliano, parlato in tutta la Spagna, e poi catalano, basco, galiziano e aranese (in Val d'Aran); il basco è l'unica non neolatina."
             }
           ]
         },
@@ -1756,27 +1756,27 @@
           ]
         },
         {
-          "titolo": "Spagna: popolazione, città e lingue",
-          "dove": "Pagine 50 e 51",
+          "titolo": "Spagna: popolazione, città ed economia",
+          "dove": "Pagine 50, 52 e 53 (solo \"Povertà e disuguaglianze\")",
           "minuti": 8,
-          "anteprima": "Guarda la carta delle lingue a pagina 51: come si dice \"Buongiorno\" nelle diverse parti della Spagna?",
+          "anteprima": "Guarda i grafici di pagina 52: da quale settore viene la maggior parte del PIL spagnolo?",
           "parole": [
             "coste",
-            "flamenco",
-            "castigliano"
+            "turismo",
+            "agrumi"
           ],
           "domande": [
             {
               "d": "Parlami della popolazione spagnola.",
-              "r": "Ha più di 48 milioni di abitanti, ma la densità è bassa perché il territorio è grande; la gente vive soprattutto sulle coste e nelle città; la vita media è alta, i figli sono pochi e la popolazione è cresciuta con l'immigrazione."
+              "r": "Ha più di 48 milioni di abitanti, ma la densità è bassa; la gente vive soprattutto sulle coste e nelle città; la vita media è alta, i figli sono pochi e la popolazione è cresciuta con l'immigrazione; il 20,5% è a rischio di povertà, soprattutto i bambini."
             },
             {
               "d": "Parlami delle città della Spagna.",
               "r": "Le più grandi sono Madrid e Barcellona; poi Valencia, Siviglia (flamenco e corrida), Saragozza e Málaga; ci sono molte piccole città antiche come Santiago de Compostela, Salamanca e Palma di Maiorca."
             },
             {
-              "d": "Quali sono le lingue ufficiali della Spagna?",
-              "r": "Il castigliano, parlato in tutta la Spagna, e poi catalano, basco, galiziano e aranese; il basco è l'unica non neolatina."
+              "d": "Parlami dell'economia spagnola.",
+              "r": "Prima era basata sull'agricoltura, oggi sul terziario (74% del PIL), soprattutto turismo: la Spagna è il secondo Paese europeo per turisti; è il primo esportatore di olive al mondo e il primo produttore di agrumi in Europa; l'industria è moderna (auto, acciaierie, elettronica), ma importa molto gas e petrolio."
             }
           ]
         },
@@ -1806,19 +1806,19 @@
           ]
         },
         {
-          "titolo": "Portogallo: popolazione, fado ed economia",
-          "dove": "Pagine 55 e 57",
+          "titolo": "Portogallo: popolazione, città, fado ed economia",
+          "dove": "Pagine 55, 56 e 57",
           "minuti": 8,
-          "anteprima": "Guarda la foto del fado a pagina 55 e della quercia da sughero a pagina 57: cosa ti fanno pensare?",
+          "anteprima": "Guarda le foto di pagina 56: cosa sono gli azulejos e la Torre di Belém?",
           "parole": [
+            "Lisbona",
             "fado",
-            "sughero",
-            "rinnovabili"
+            "sughero"
           ],
           "domande": [
             {
-              "d": "Parlami della popolazione del Portogallo.",
-              "r": "Ha circa 10,4 milioni di abitanti, che vivono soprattutto sulle coste, vicino a Lisbona e Porto; i paesi dell'interno si svuotano e invecchiano; il 68% è cattolico."
+              "d": "Parlami della popolazione e delle città del Portogallo.",
+              "r": "Circa 10,4 milioni di abitanti vivono soprattutto sulle coste; Lisbona, sul Tejo, è la capitale e il centro politico, economico e culturale; Porto, sul Douro, è il centro dell'economia del Nord, con gli azulejos; Coimbra ha l'università più antica del Paese; l'interno si spopola e invecchia."
             },
             {
               "d": "Che cos'è il fado?",
@@ -1876,13 +1876,6 @@
           "pag": "49"
         },
         {
-          "tipo": "vf",
-          "d": "Il flamenco è nato nel Nord della Spagna.",
-          "giusta": false,
-          "spiega": "La sua origine si deve ai nomadi del Sud della Spagna.",
-          "pag": "50"
-        },
-        {
           "tipo": "scelta",
           "d": "Quale lingua parlata in Spagna non è neolatina?",
           "opzioni": [
@@ -1893,6 +1886,25 @@
           ],
           "giusta": 2,
           "pag": "51"
+        },
+        {
+          "tipo": "vf",
+          "d": "Oggi la maggior parte del PIL spagnolo viene dall'agricoltura.",
+          "giusta": false,
+          "spiega": "Il 74% viene dal settore terziario, soprattutto dal turismo.",
+          "pag": "52"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Di quale prodotto la Spagna è il primo esportatore al mondo?",
+          "opzioni": [
+            "Vino",
+            "Olive",
+            "Riso",
+            "Sughero"
+          ],
+          "giusta": 1,
+          "pag": "52"
         },
         {
           "tipo": "scelta",
@@ -1915,15 +1927,15 @@
         },
         {
           "tipo": "scelta",
-          "d": "Qual è la produzione agricola principale del Portogallo?",
+          "d": "In quale città si trova la più antica università del Portogallo?",
           "opzioni": [
-            "Il grano",
-            "La viticoltura",
-            "Il riso",
-            "Il cotone"
+            "Lisbona",
+            "Porto",
+            "Coimbra",
+            "Faro"
           ],
-          "giusta": 1,
-          "pag": "57"
+          "giusta": 2,
+          "pag": "56"
         }
       ]
     }
