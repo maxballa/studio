@@ -91,12 +91,17 @@
     { "id": "2026-12-14-inglese-test", "consegna": "2026-12-14", "materia": "Inglese", "tipo": "studio", "testo": "Test sull'unità 2: Simple Past di be e have, there was/were, espressioni di tempo passato e lessico (pag. 26-27)" },
     { "id": "2026-12-14-scienze", "consegna": "2026-12-14", "materia": "Scienze", "tipo": "studio", "testo": "Leggere da pag. 33 a pag. 37" },
 
+    { "id": "2026-12-15-aritmetica-studio", "consegna": "2026-12-15", "materia": "Aritmetica", "tipo": "studio", "testo": "Studiare pag. 388" },
+    { "id": "2026-12-15-aritmetica-esercizi", "consegna": "2026-12-15", "materia": "Aritmetica", "tipo": "scritto", "testo": "Esercizi di pag. 389 e pag. 427 n. 426 e 428" },
     { "id": "2026-12-15-approfondimento-verifica", "consegna": "2026-12-15", "materia": "Approfondimento", "tipo": "studio", "testo": "Verifica sul diario: studiare le pagine generali sul libro di antologia (pag. 300-305) e gli appunti" },
     { "id": "2026-12-15-francese-studio", "consegna": "2026-12-15", "materia": "Francese", "tipo": "studio", "testo": "\"Dans la rue\" e \"communication\" pag. 98: ascoltare, copiare, tradurre e studiare" },
     { "id": "2026-12-15-francese-esercizi", "consegna": "2026-12-15", "materia": "Francese", "tipo": "scritto", "testo": "Esercizi pag. 99 n. 10, 11, 12 e 13" },
     { "id": "2026-12-15-francese-interrogazione", "consegna": "2026-12-15", "materia": "Francese", "tipo": "studio", "testo": "Continuano le interrogazioni sul dialogo e sul lessico" },
 
     { "id": "2026-12-16-antologia-tema", "consegna": "2026-12-16", "materia": "Antologia", "tipo": "studio", "testo": "Tema in classe" },
+
+    { "id": "2026-12-17-arte-lettura", "consegna": "2026-12-17", "materia": "Arte", "tipo": "studio", "testo": "Leggere pag. 151 e 152" },
+    { "id": "2026-12-17-arte-studio", "consegna": "2026-12-17", "materia": "Arte", "tipo": "studio", "testo": "Studiare pag. 153 e 155 sul gotico", "nota": "Arco a sesto acuto, volta a crociera ogivale, vetrata, rosone gotico, guglia, pinnacolo e arco rampante." },
 
     { "id": "2026-12-18-tecnologia-scatolina", "consegna": "2026-12-18", "materia": "Tecnologia", "tipo": "pratica", "testo": "Finire la scatolina a piramide a base quadrata, decorarla e metterci un pensierino", "nota": "Schema su Classroom. Decorazioni con disegni natalizi; il pensierino si scambia con i compagni e può essere fatto a mano." },
     { "id": "2026-12-18-francese-studio", "consegna": "2026-12-18", "materia": "Francese", "tipo": "studio", "testo": "\"Les sports\" e \"communication\" pag. 100: ascoltare, copiare, tradurre e studiare" },
