@@ -78,7 +78,7 @@
     { "id": "2026-12-10-aritmetica-esercizi", "consegna": "2026-12-10", "materia": "Aritmetica", "tipo": "scritto", "testo": "Esercizi pag. A419 n. 306 e 307, pag. A420 n. 316, 317 e 318" },
     { "id": "2026-12-10-aritmetica-riepilogo", "consegna": "2026-12-10", "materia": "Aritmetica", "tipo": "scritto", "testo": "Esercizi di riepilogo pag. A435 n. 1, 2, 5, 6, 11 e 14" },
 
-    { "id": "2026-12-11-tecnologia-verifica", "consegna": "2026-12-11", "materia": "Tecnologia", "tipo": "studio", "testo": "Verifica di teoria sugli impianti di un edificio (pag. 173-178 e questionario)" },
+    { "id": "2026-12-11-tecnologia-verifica", "consegna": "2026-12-11", "materia": "Tecnologia", "tipo": "studio", "testo": "Verifica di teoria sugli impianti di un edificio (pag. 173-178 e questionario)", "nota": "Fare attenzione anche alle immagini e alle didascalie. Sul registro le pagine sono scritte in due modi: 173-178 in una voce, 173-177 e questionario nell'altra." },
     { "id": "2026-12-11-tecnologia-solidi", "consegna": "2026-12-11", "materia": "Tecnologia", "tipo": "pratica", "testo": "Preparare tutti i solidi per la valutazione", "nota": "Parallelepipedo, piramide quadrata, piramide e prisma triangolare, piramide e prisma esagonale, piramide e prisma pentagonale." },
     { "id": "2026-12-11-francese-interrogazione", "consegna": "2026-12-11", "materia": "Francese", "tipo": "studio", "testo": "Interrogazione sul dialogo e sul lessico dell'unità 6", "nota": "Si comincia venerdì 11. Le ragazze studiano le parti di Chloé, Louise e la passante." },
     { "id": "2026-12-11-francese-communication", "consegna": "2026-12-11", "materia": "Francese", "tipo": "studio", "testo": "\"Communication\" pag. 96: ascoltare, copiare, tradurre e studiare" },
