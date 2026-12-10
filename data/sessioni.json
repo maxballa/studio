@@ -1938,6 +1938,252 @@
           "pag": "56"
         }
       ]
+    },
+    {
+      "id": "tecnologia-verifica-impianti-173-178",
+      "data": "2026-12-11",
+      "materia": "tecnologia",
+      "titolo": "Verifica: gli impianti dell'abitazione",
+      "dove": "Pagine 173-178",
+      "pezzi": [
+        {
+          "titolo": "L'impianto idrico-sanitario",
+          "dove": "Pagina 173",
+          "minuti": 8,
+          "anteprima": "Guarda la casa tagliata a metà: segui il tubo blu dalla strada fino al bagno.",
+          "parole": [
+            "allacciamento",
+            "colonne montanti",
+            "sifone"
+          ],
+          "domande": [
+            {
+              "d": "Cos'è l'impianto idrico-sanitario?",
+              "r": "Porta negli edifici l'acqua dell'acquedotto pubblico e smaltisce l'acqua di scarico attraverso la fognatura."
+            },
+            {
+              "d": "Da quali parti è formato?",
+              "r": "Allacciamento alla rete idrica, colonne montanti, tubo di allacciamento dell'appartamento, tubi delle acque sporche e sanitari con i sifoni."
+            },
+            {
+              "d": "A cosa servono il sifone e il foro di troppo pieno?",
+              "r": "Il sifone è un tubo a doppia U che trattiene acqua e blocca gli odori; il troppo pieno porta l'acqua in più nello scarico perché il sanitario non trabocchi."
+            }
+          ]
+        },
+        {
+          "titolo": "L'impianto termico",
+          "dove": "Pagina 174 e riquadro di pagina 175",
+          "minuti": 8,
+          "anteprima": "Guarda le frecce rosse e blu nella casa: dove va l'acqua calda e da dove torna?",
+          "parole": [
+            "caldaia",
+            "radiatori",
+            "circuito chiuso"
+          ],
+          "domande": [
+            {
+              "d": "Come funziona il sistema a termosifoni?",
+              "r": "La caldaia scalda l'acqua a circa 70 °C, l'acqua va nei tubi fino ai radiatori, scalda la stanza, si raffredda e torna alla caldaia in un circuito chiuso."
+            },
+            {
+              "d": "Perché conviene l'impianto a pannelli radianti?",
+              "r": "Usa acqua a 30-40 °C, quindi si risparmia energia, ci sono meno scarichi nocivi e il calore dal pavimento è uniforme."
+            },
+            {
+              "d": "Quali impianti scaldano con l'aria?",
+              "r": "Il ventilconvettore, con serpentine di acqua calda e piccole ventole, e la pompa di calore, con bocchettoni a pavimento e al soffitto."
+            }
+          ]
+        },
+        {
+          "titolo": "L'impianto elettrico",
+          "dove": "Pagina 175",
+          "minuti": 8,
+          "anteprima": "Guarda il cerchio con il cavo giallo e verde: dove va a finire?",
+          "parole": [
+            "contatore",
+            "centralina",
+            "messa a terra"
+          ],
+          "domande": [
+            {
+              "d": "Come è distribuita la corrente in un edificio?",
+              "r": "Interruttore generale con contatore, scatola di derivazione, centralina di distribuzione, cavi nei muri, poi prese, interruttori e punti luce."
+            },
+            {
+              "d": "Cosa fanno il contatore, l'interruttore generale e il differenziale magnetotermico?",
+              "r": "Il contatore registra il consumo, l'interruttore generale regola e blocca la corrente, il differenziale nella centralina la blocca se c'è un problema."
+            },
+            {
+              "d": "Cos'è la messa a terra?",
+              "r": "Un cavo con la guaina gialla e verde che va dalle prese a una piastra di rame nel terreno e disperde la corrente perché nessuno resti folgorato."
+            }
+          ]
+        },
+        {
+          "titolo": "Altre parti dell'impianto elettrico",
+          "dove": "Pagina 176",
+          "minuti": 8,
+          "anteprima": "Guarda il disegno dell'antifurto: quali pezzi riconosci?",
+          "parole": [
+            "videocitofono",
+            "parabola",
+            "antifurto"
+          ],
+          "domande": [
+            {
+              "d": "Com'è fatto l'impianto videocitofonico?",
+              "r": "Una tastiera di selezione collegata a ogni interno, una telecamera, un altoparlante e un apriporta per la serratura elettrica."
+            },
+            {
+              "d": "Come arrivano in casa il telefono e la televisione?",
+              "r": "Il telefono da una presa principale e prese derivate, o via Internet con il VoIP; la TV dall'antenna o dalla parabola collegate a un decoder."
+            },
+            {
+              "d": "Da cosa è formato l'antifurto?",
+              "r": "Centrale di comando, organi di rilevazione (sensori), organi di comando (tastiere, telecomandi) e organi di segnalazione (sirene, combinatori telefonici)."
+            }
+          ]
+        },
+        {
+          "titolo": "Il gas e l'acqua da proteggere",
+          "dove": "Pagine 177 e 178",
+          "minuti": 8,
+          "anteprima": "Guarda i tubi gialli del gas e il contatore dell'acqua: cosa misurano?",
+          "parole": [
+            "metano",
+            "sicurezza",
+            "risparmio"
+          ],
+          "domande": [
+            {
+              "d": "A cosa serve il gas e come arriva?",
+              "r": "Alimenta caldaie e piani di cottura; il metano arriva con i metanodotti e passa da un contatore in una nicchia che registra i metri cubi."
+            },
+            {
+              "d": "Quali sono le regole per usare il gas in sicurezza?",
+              "r": "Buon ricambio d'aria, fumi sempre all'esterno, fornelli con il controllo della fiamma, tubo flessibile cambiato ogni 5 anni o alla scadenza; utile un rilevatore di gas."
+            },
+            {
+              "d": "Come si può risparmiare acqua?",
+              "r": "Con miscelatori e WC a doppio tasto, facendo la doccia invece del bagno, chiudendo il rubinetto mentre ci si insapona e riparando i rubinetti che gocciolano."
+            }
+          ]
+        }
+      ],
+      "quiz": [
+        {
+          "tipo": "scelta",
+          "d": "Cos'è il sifone?",
+          "opzioni": [
+            "Un tubo a doppia U che trattiene acqua",
+            "Un foro che porta via l'acqua in più",
+            "Il tubo che porta l'acqua ai piani",
+            "La valvola che chiude l'acqua"
+          ],
+          "giusta": 0,
+          "pag": "173"
+        },
+        {
+          "tipo": "vf",
+          "d": "Le colonne montanti portano l'acqua ai singoli piani.",
+          "giusta": true,
+          "pag": "173"
+        },
+        {
+          "tipo": "scelta",
+          "d": "A che temperatura la caldaia scalda l'acqua dei termosifoni?",
+          "opzioni": [
+            "30-40 °C",
+            "Circa 70 °C",
+            "100 °C",
+            "20 °C"
+          ],
+          "giusta": 1,
+          "pag": "174"
+        },
+        {
+          "tipo": "vf",
+          "d": "I pannelli radianti a pavimento usano acqua più calda dei termosifoni.",
+          "giusta": false,
+          "spiega": "Usano acqua a 30-40 °C, per questo fanno risparmiare energia.",
+          "pag": "174"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Cosa recuperano le caldaie a condensazione?",
+          "opzioni": [
+            "Il calore dei fumi di combustione",
+            "L'acqua piovana",
+            "Il gas non bruciato",
+            "L'aria viziata"
+          ],
+          "giusta": 0,
+          "pag": "175"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Di che colore è la guaina del cavo di messa a terra?",
+          "opzioni": [
+            "Rossa e nera",
+            "Gialla e verde",
+            "Blu",
+            "Bianca e grigia"
+          ],
+          "giusta": 1,
+          "pag": "175"
+        },
+        {
+          "tipo": "vf",
+          "d": "Il contatore elettrico blocca il flusso della corrente.",
+          "giusta": false,
+          "spiega": "Il contatore registra il consumo; è l'interruttore generale che regola e blocca la corrente.",
+          "pag": "175"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Nell'antifurto, sirene e combinatori telefonici sono...",
+          "opzioni": [
+            "Organi di rilevazione",
+            "Organi di comando",
+            "Organi di segnalazione",
+            "La centrale"
+          ],
+          "giusta": 2,
+          "pag": "176"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Ogni quanto va cambiato il tubo flessibile del gas?",
+          "opzioni": [
+            "Ogni anno",
+            "Ogni 5 anni o alla scadenza",
+            "Ogni 10 anni",
+            "Mai"
+          ],
+          "giusta": 1,
+          "pag": "177"
+        },
+        {
+          "tipo": "vf",
+          "d": "Prima di entrare nell'edificio il gas passa da un contatore che registra i metri cubi.",
+          "giusta": true,
+          "pag": "177"
+        },
+        {
+          "tipo": "scelta",
+          "d": "Quanta acqua consuma al giorno, più o meno, una persona in Italia?",
+          "opzioni": [
+            "Circa 250 litri",
+            "Circa 50 litri",
+            "Circa 1000 litri",
+            "Circa 10 litri"
+          ],
+          "giusta": 0,
+          "pag": "178"
+        }
+      ]
     }
   ]
 }
