@@ -1,11 +1,5 @@
 {
   "compiti": [
-    { "id": "2026-11-19-storia-interrogazione", "consegna": "2026-11-19", "materia": "Storia", "tipo": "studio", "testo": "Interrogazione di recupero sul capitolo 14, L'Italia degli Stati regionali (pag. 370-384)", "nota": "Ripassare bene il Ducato di Savoia (pag. 378). Escluso il box di educazione civica di pag. 381.", "sessione": "storia-c14-interrogazione-370-384" },
-
-    { "id": "2026-11-19-arte", "consegna": "2026-11-19", "materia": "Arte", "tipo": "studio", "testo": "Studiare gli appunti sul quaderno e le pag. 130-133" },
-    { "id": "2026-11-19-aritmetica", "consegna": "2026-11-19", "materia": "Aritmetica", "tipo": "scritto", "testo": "Esercizi pag. 407 n. 141 e 145" },
-    { "id": "2026-11-19-scienze", "consegna": "2026-11-19", "materia": "Scienze", "tipo": "scritto", "testo": "Consegnare su Classroom la presentazione sull'elemento chimico assegnato" },
-
     { "id": "2026-11-20-tecnologia-recupero", "consegna": "2026-11-20", "materia": "Tecnologia", "tipo": "studio", "testo": "Interrogazione di recupero: strutture portanti, fondazioni, coperture, involucri", "sessione": "tecnologia-verifica-edilizia-150-158" },
     { "id": "2026-11-20-tecnologia-mappe", "consegna": "2026-11-20", "materia": "Tecnologia", "tipo": "scritto", "testo": "Preparare le mappe per l'interrogazione di recupero", "nota": "Obbligatorie: una o più mappe sintetiche con parole chiave, da mostrare al prof prima dell'interrogazione." },
     { "id": "2026-11-20-tecnologia-disegno", "consegna": "2026-11-20", "materia": "Tecnologia", "tipo": "pratica", "testo": "Finire di costruire prisma e piramide triangolari", "nota": "Portarli a scuola in una scatolina perché non si rompano." },
@@ -94,20 +88,27 @@
 
     { "id": "2026-12-15-aritmetica-studio", "consegna": "2026-12-15", "materia": "Aritmetica", "tipo": "studio", "testo": "Studiare pag. 388" },
     { "id": "2026-12-15-aritmetica-esercizi", "consegna": "2026-12-15", "materia": "Aritmetica", "tipo": "scritto", "testo": "Esercizi di pag. 389 e pag. 427 n. 426 e 428" },
+    { "id": "2026-12-15-musica-moonriver", "consegna": "2026-12-15", "materia": "Musica", "tipo": "pratica", "testo": "Interrogazione pratica su Moon River" },
     { "id": "2026-12-15-approfondimento-verifica", "consegna": "2026-12-15", "materia": "Approfondimento", "tipo": "studio", "testo": "Verifica sul diario: studiare le pagine generali sul libro di antologia (pag. 300-305) e gli appunti" },
     { "id": "2026-12-15-francese-studio", "consegna": "2026-12-15", "materia": "Francese", "tipo": "studio", "testo": "\"Dans la rue\" e \"communication\" pag. 98: ascoltare, copiare, tradurre e studiare" },
     { "id": "2026-12-15-francese-esercizi", "consegna": "2026-12-15", "materia": "Francese", "tipo": "scritto", "testo": "Esercizi pag. 99 n. 10, 11, 12 e 13" },
     { "id": "2026-12-15-francese-interrogazione", "consegna": "2026-12-15", "materia": "Francese", "tipo": "studio", "testo": "Continuano le interrogazioni sul dialogo e sul lessico" },
 
     { "id": "2026-12-16-antologia-tema", "consegna": "2026-12-16", "materia": "Antologia", "tipo": "studio", "testo": "Tema in classe" },
+    { "id": "2026-12-16-antologia-brano", "consegna": "2026-12-16", "materia": "Antologia", "tipo": "scritto", "testo": "Leggere il brano da pag. 135 e fare tutti gli esercizi di pag. 138 e 139 tranne il 16 e il 17" },
 
     { "id": "2026-12-17-arte-lettura", "consegna": "2026-12-17", "materia": "Arte", "tipo": "studio", "testo": "Leggere pag. 151 e 152" },
     { "id": "2026-12-17-arte-studio", "consegna": "2026-12-17", "materia": "Arte", "tipo": "studio", "testo": "Studiare pag. 153 e 155 sul gotico", "nota": "Arco a sesto acuto, volta a crociera ogivale, vetrata, rosone gotico, guglia, pinnacolo e arco rampante." },
 
     { "id": "2026-12-18-tecnologia-scatolina", "consegna": "2026-12-18", "materia": "Tecnologia", "tipo": "pratica", "testo": "Finire la scatolina a piramide a base quadrata, decorarla e metterci un pensierino", "nota": "Schema su Classroom. Decorazioni con disegni natalizi; il pensierino si scambia con i compagni e può essere fatto a mano." },
+    { "id": "2026-12-18-tecnologia-dizionario", "consegna": "2026-12-18", "materia": "Tecnologia", "tipo": "scritto", "testo": "Cercare sul dizionario lavabo, convogliare, diramarsi e scrivere il significato sul quaderno" },
+    { "id": "2026-12-18-edcivica-barriere", "consegna": "2026-12-18", "materia": "Educazione civica", "tipo": "scritto", "testo": "Barriere architettoniche, consegna intermedia: scrivere su Classroom le scelte per il lavoro", "nota": "Rispondere a 4 domande: quale percorso hai scelto; quale oggetto usi per simulare il passaggio \"su ruote\" di una carrozzina; se fai il lavoro da sola o con qualcuno; come pensi di consegnarlo (cartaceo, slide, video...)." },
     { "id": "2026-12-18-francese-studio", "consegna": "2026-12-18", "materia": "Francese", "tipo": "studio", "testo": "\"Les sports\" e \"communication\" pag. 100: ascoltare, copiare, tradurre e studiare" },
     { "id": "2026-12-18-francese-esercizi", "consegna": "2026-12-18", "materia": "Francese", "tipo": "scritto", "testo": "Esercizi pag. 101 n. 17, 18, 19, 20 e 21" },
     { "id": "2026-12-18-francese-interrogazione", "consegna": "2026-12-18", "materia": "Francese", "tipo": "studio", "testo": "Continuano le interrogazioni sul dialogo e sul lessico" },
+    { "id": "2026-12-18-musica-concept", "consegna": "2026-12-18", "materia": "Musica", "tipo": "scritto", "testo": "Finire la tabella dei 3 concept album" },
+    { "id": "2026-12-18-musica-disegni", "consegna": "2026-12-18", "materia": "Musica", "tipo": "pratica", "testo": "Fare due disegni che rappresentano i concept album" },
+    { "id": "2026-12-18-musica-radio", "consegna": "2026-12-18", "materia": "Musica", "tipo": "studio", "testo": "Fare una ricerca scritta sulla radio e studiarla" },
     { "id": "2026-12-18-geografia-verifica", "consegna": "2026-12-18", "materia": "Geografia", "tipo": "studio", "testo": "Verifica di geografia sulla Francia", "nota": "Sul registro è segnata venerdì 18 alle 13, ma il venerdì non c'è geografia." }
   ]
 }
