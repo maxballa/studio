@@ -31,7 +31,8 @@
     { "data": "2026-12-15", "ora": 4, "materia": "Musica", "tipo": "Interrogazione", "cosa": "Pratica su Moon River" },
     { "data": "2026-12-16", "ora": 4, "materia": "Antologia", "tipo": "Verifica", "cosa": "Tema in classe" },
     { "data": "2026-12-18", "ora": 3, "materia": "Francese", "tipo": "Interrogazione", "cosa": "Dialogo e lessico, continua (\"Les sports\" pag. 100)" },
-    { "data": "2026-12-18", "ora": 3, "materia": "Geografia", "tipo": "Verifica", "cosa": "La Francia (sul registro è segnata venerdì alle 13)" }
+    { "data": "2026-12-18", "ora": 3, "materia": "Geografia", "tipo": "Verifica", "cosa": "La Francia (sul registro è segnata venerdì alle 13)" },
+    { "data": "2026-12-22", "ora": 4, "materia": "Musica", "tipo": "Interrogazione", "cosa": "Moon River" }
   ],
   "note": [
     { "data": "2026-10-27", "ora": 1, "materia": "Aritmetica", "testo": "Foglio protocollo per la verifica" },
