@@ -1,17 +1,5 @@
 {
   "compiti": [
-    { "id": "2026-11-27-tecnologia-solidi", "consegna": "2026-11-27", "materia": "Tecnologia", "tipo": "pratica", "testo": "Finire prisma e piramide a base esagonale iniziati in classe", "nota": "Portarli a scuola in modo che non si rompano." },
-    { "id": "2026-11-27-tecnologia-pentagono", "consegna": "2026-11-27", "materia": "Tecnologia", "tipo": "studio", "testo": "Ripassare la procedura per disegnare il pentagono" },
-    { "id": "2026-11-27-tecnologia-riscaldamento", "consegna": "2026-11-27", "materia": "Tecnologia", "tipo": "studio", "testo": "Studiare l'impianto di riscaldamento a pag. 174" },
-    { "id": "2026-11-27-tecnologia-questionario", "consegna": "2026-11-27", "materia": "Tecnologia", "tipo": "scritto", "testo": "Rispondere alle domande del questionario dalla 5 alla 10" },
-    { "id": "2026-11-27-francese-dialogo", "consegna": "2026-11-27", "materia": "Francese", "tipo": "scritto", "testo": "Dialogo di pag. 94: ascoltarlo più volte, copiare e tradurre la prima parte" },
-    { "id": "2026-11-27-francese-esercizi", "consegna": "2026-11-27", "materia": "Francese", "tipo": "scritto", "testo": "Esercizi pag. 95 n. 2 e pag. 177 n. 1" },
-    { "id": "2026-11-27-grammatica-esercizi", "consegna": "2026-11-27", "materia": "Grammatica", "tipo": "scritto", "testo": "Sul volume di sintassi fare tutti gli esercizi di pag. 15 e 16" },
-    { "id": "2026-11-27-grammatica-verifica", "consegna": "2026-11-27", "materia": "Grammatica", "tipo": "studio", "testo": "Verifica sui verbi passivi: studiare i verbi passivi" },
-    { "id": "2026-11-27-musica-morricone", "consegna": "2026-11-27", "materia": "Musica", "tipo": "scritto", "testo": "Guardare su Classroom il brano di Morricone e scrivere esattamente com'è fatto" },
-    { "id": "2026-11-27-musica-poesia", "consegna": "2026-11-27", "materia": "Musica", "tipo": "pratica", "testo": "Stampare la poesia letta in classe" },
-    { "id": "2026-11-27-francese-verifica", "consegna": "2026-11-27", "materia": "Francese", "tipo": "studio", "testo": "Verifica scritta sull'unità 5: lessico, comunicazione, grammatica, verbi, comprensione", "nota": "Sul registro ora è segnata venerdì 27 e non più martedì 24." },
-
     { "id": "2026-11-30-geografia-spagna", "consegna": "2026-11-30", "materia": "Geografia", "tipo": "scritto", "testo": "Completare il lavoro sulla Spagna" },
     { "id": "2026-11-30-geografia-stati", "consegna": "2026-11-30", "materia": "Geografia", "tipo": "scritto", "testo": "Carta d'identità e bandiera di Andorra e del Portogallo", "nota": "Portare il quaderno con gli Stati." },
     { "id": "2026-11-30-geometria", "consegna": "2026-11-30", "materia": "Geometria", "tipo": "scritto", "testo": "Problemi sul quaderno: pag. 270 n. 153, pag. 268 n. 134 e 135, pag. 262 n. 69" },
@@ -92,6 +80,26 @@
     { "id": "2026-12-22-aritmetica", "consegna": "2026-12-22", "materia": "Aritmetica", "tipo": "scritto", "testo": "Esercizi pag. A431 n. 474, 475 e 479", "nota": "Guardare prima l'esercizio guida n. 478." },
     { "id": "2026-12-22-musica-moonriver", "consegna": "2026-12-22", "materia": "Musica", "tipo": "pratica", "testo": "Interrogazione su Moon River: studiare ancora bene il brano" },
     { "id": "2026-12-22-musica-note", "consegna": "2026-12-22", "materia": "Musica", "tipo": "scritto", "testo": "Scrivere a matita le note sulla fotocopia consegnata in classe" },
-    { "id": "2026-12-22-musica-lovemetender", "consegna": "2026-12-22", "materia": "Musica", "tipo": "pratica", "testo": "Studiare il brano nuovo, Love me tender" }
+    { "id": "2026-12-22-musica-lovemetender", "consegna": "2026-12-22", "materia": "Musica", "tipo": "pratica", "testo": "Studiare il brano nuovo, Love me tender" },
+
+    { "id": "2027-01-08-tecnologia-proiezioni", "consegna": "2027-01-08", "materia": "Tecnologia", "tipo": "scritto", "testo": "Finire sul quaderno gli esercizi sulle proiezioni ortogonali iniziati in classe", "nota": "Le slide sono su Classroom." },
+    { "id": "2027-01-08-francese-ripasso", "consegna": "2027-01-08", "materia": "Francese", "tipo": "studio", "testo": "Ripassare le due forme interrogative a pag. 103" },
+    { "id": "2027-01-08-francese-ilfaut", "consegna": "2027-01-08", "materia": "Francese", "tipo": "scritto", "testo": "Schematizzare \"il faut + infinitif\" sul quaderno, nella parte di grammaire" },
+    { "id": "2027-01-08-francese-esercizi-103", "consegna": "2027-01-08", "materia": "Francese", "tipo": "scritto", "testo": "Esercizi 6 e 7 pag. 103 e 104" },
+    { "id": "2027-01-08-francese-esercizi-176", "consegna": "2027-01-08", "materia": "Francese", "tipo": "scritto", "testo": "Tutti gli esercizi da pag. 176 a pag. 180, fino al n. 17" },
+    { "id": "2027-01-08-musica-caparezza", "consegna": "2027-01-08", "materia": "Musica", "tipo": "scritto", "testo": "Ricerca personale sul concept album Exuvia di Caparezza" },
+    { "id": "2027-01-08-musica-deandre", "consegna": "2027-01-08", "materia": "Musica", "tipo": "scritto", "testo": "Ricerca personale sul concept album Non al denaro non all'amore né al cielo di Fabrizio De André" },
+    { "id": "2027-01-08-grammatica", "consegna": "2027-01-08", "materia": "Grammatica", "tipo": "scritto", "testo": "Volume di sintassi: tutti gli esercizi di pag. 23 e 24, pag. 39 n. 1-3" },
+
+    { "id": "2027-01-12-musica-ripasso", "consegna": "2027-01-12", "materia": "Musica", "tipo": "pratica", "testo": "Ripassare i brani fatti finora, fino a Moon River" },
+    { "id": "2027-01-12-musica-brani-nuovi", "consegna": "2027-01-12", "materia": "Musica", "tipo": "pratica", "testo": "Studiare i brani nuovi: Love me tender, Scarborough Fair, Lili Marlene" },
+    { "id": "2027-01-12-approfondimento-diario", "consegna": "2027-01-12", "materia": "Approfondimento", "tipo": "scritto", "testo": "Scrivere sul diario il racconto delle vacanze di Natale", "nota": "La prof rivede i diari e valuta l'impegno." },
+
+    { "id": "2027-01-14-storia-studio", "consegna": "2027-01-14", "materia": "Storia", "tipo": "studio", "testo": "Studiare fino a pag. 37 compresa" },
+    { "id": "2027-01-14-aritmetica-verifica", "consegna": "2027-01-14", "materia": "Aritmetica", "tipo": "studio", "testo": "Verifica di aritmetica sulle operazioni con le frazioni" },
+
+    { "id": "2027-01-15-edcivica-percorso", "consegna": "2027-01-15", "materia": "Educazione civica", "tipo": "pratica", "testo": "Barriere architettoniche: fare il percorso scelto e annotare barriere ed elementi facilitatori", "nota": "Percorso abituale a piedi di 10-15 minuti, con un oggetto su ruote che simula la carrozzina (passeggino, bici, trolley, carrello). Da sola o in coppia. Annotare, anche con foto, le barriere permanenti o temporanee e gli elementi che aiutano (rampe, montascale)." },
+    { "id": "2027-01-15-edcivica-elaborato", "consegna": "2027-01-15", "materia": "Educazione civica", "tipo": "scritto", "testo": "Barriere architettoniche: preparare l'elaborato e consegnarlo su Classroom entro il 15 gennaio", "nota": "Cartaceo (cartellone, testo con foto) o digitale (video, slide, documento). Deve mostrare il percorso, le barriere, gli elementi facilitatori e i commenti personali. Se è cartaceo, caricare una foto su Classroom e portarlo in classe il 15." },
+    { "id": "2027-01-15-geografia-verifica", "consegna": "2027-01-15", "materia": "Geografia", "tipo": "studio", "testo": "Verifica di geografia: posizione degli Stati sulla carta muta e capitali", "nota": "Sul registro è segnata venerdì 15 alle 12, ma il venerdì non c'è geografia." }
   ]
 }
