@@ -55,6 +55,7 @@
     { "data": "2026-12-11", "ora": 5, "materia": "Antologia", "testo": "Libro di antologia" },
     { "data": "2026-12-18", "ora": 1, "materia": "Tecnologia", "testo": "Scatolina a piramide decorata con il pensierino da scambiare" },
     { "data": "2027-01-12", "ora": 5, "materia": "Approfondimento", "testo": "Diario per la revisione" },
-    { "data": "2027-01-15", "ora": 1, "materia": "Educazione civica", "testo": "Elaborato sulle barriere architettoniche, se è cartaceo" }
+    { "data": "2027-01-15", "ora": 1, "materia": "Educazione civica", "testo": "Elaborato sulle barriere architettoniche, se è cartaceo" },
+    { "data": "2027-01-19", "ora": 5, "materia": "Approfondimento", "testo": "Libro \"In cerca di giorni felici\" di Ana Novac (Mondadori)" }
   ]
 }

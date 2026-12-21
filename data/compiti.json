@@ -100,6 +100,8 @@
 
     { "id": "2027-01-15-edcivica-percorso", "consegna": "2027-01-15", "materia": "Educazione civica", "tipo": "pratica", "testo": "Barriere architettoniche: fare il percorso scelto e annotare barriere ed elementi facilitatori", "nota": "Percorso abituale a piedi di 10-15 minuti, con un oggetto su ruote che simula la carrozzina (passeggino, bici, trolley, carrello). Da sola o in coppia. Annotare, anche con foto, le barriere permanenti o temporanee e gli elementi che aiutano (rampe, montascale)." },
     { "id": "2027-01-15-edcivica-elaborato", "consegna": "2027-01-15", "materia": "Educazione civica", "tipo": "scritto", "testo": "Barriere architettoniche: preparare l'elaborato e consegnarlo su Classroom entro il 15 gennaio", "nota": "Cartaceo (cartellone, testo con foto) o digitale (video, slide, documento). Deve mostrare il percorso, le barriere, gli elementi facilitatori e i commenti personali. Se è cartaceo, caricare una foto su Classroom e portarlo in classe il 15." },
-    { "id": "2027-01-15-geografia-verifica", "consegna": "2027-01-15", "materia": "Geografia", "tipo": "studio", "testo": "Verifica di geografia: posizione degli Stati sulla carta muta e capitali", "nota": "Sul registro è segnata venerdì 15 alle 12, ma il venerdì non c'è geografia." }
+    { "id": "2027-01-15-geografia-verifica", "consegna": "2027-01-15", "materia": "Geografia", "tipo": "studio", "testo": "Verifica di geografia: posizione degli Stati sulla carta muta e capitali", "nota": "Sul registro è segnata venerdì 15 alle 12, ma il venerdì non c'è geografia." },
+
+    { "id": "2027-01-19-approfondimento-libro", "consegna": "2027-01-19", "materia": "Approfondimento", "tipo": "pratica", "testo": "Portare il libro \"In cerca di giorni felici\" di Ana Novac", "nota": "Mondadori editore." }
   ]
 }
