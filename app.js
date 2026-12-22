@@ -125,8 +125,8 @@
       return r.json();
     });
   }
-  Promise.all([carica('sessioni'), carica('orario'), carica('config'), carica('compiti').catch(function () { return { compiti: [] }; })]).then(function (r) {
-    S.dati = { sessioni: r[0], orario: r[1], config: r[2], compiti: r[3] };
+  Promise.all([carica('sessioni'), carica('orario'), carica('config'), carica('compiti').catch(function () { return { compiti: [] }; }), carica('natale').catch(function () { return null; })]).then(function (r) {
+    S.dati = { sessioni: r[0], orario: r[1], config: r[2], compiti: r[3], natale: r[4] };
     if (!store.fatti) store.fatti = {};
     vai('oggi');
   }).catch(function () {
@@ -141,7 +141,8 @@
     window.scrollTo(0, 0);
   }
   function render() {
-    document.body.className = S.view === 'pausa' ? 'pausa' : '';
+    document.body.className = S.view === 'pausa' ? 'pausa' : S.view === 'oggi' && natAttivo() ? 'natale' : '';
+    S.reso = oggi();
     var f = VISTE[S.view];
     $app.innerHTML = f ? f() : '';
     if (S.view === 'lettura' || S.view === 'pausa' || S.view === 'ripasso') aggiornaTimer();
@@ -310,6 +311,7 @@
   }
 
   VISTE.oggi = function () {
+    if (natAttivo()) return VISTE.natale();
     var giorno = prossimoGiornoScuola();
     var etichetta = giorniTra(oggi(), giorno) === 1 ? 'domani' : fmtData(giorno).split(' ')[0].toLowerCase();
     var tutti = elencoCompiti();
@@ -391,6 +393,105 @@
       '<button class="link trasparente" data-a="registro">' + ico('grafico', 20) + ' Per papà</button></div>';
 
     return '<div class="screen">' + head + '<div class="grid-3">' + sinistra + '<div class="col" style="gap:22px">' + rip + zaino + arrivo + daRip + '</div></div>' + nav + '</div>';
+  };
+
+  // ---------- tema di Natale (data/natale.json, si spegne da solo dopo la data "al") ----------
+  var NAT_ICONE = {
+    albero: '<path d="M24 4 L38 24 H31 L42 40 H6 L17 24 H10Z" fill="#1E6B52"></path><rect x="20" y="40" width="8" height="7" fill="#7A4A2A"></rect>',
+    regalo: '<rect x="6" y="18" width="36" height="26" rx="4" fill="#C22F4E"></rect><rect x="20" y="18" width="8" height="26" fill="#FFD45C"></rect><path d="M24 17 q-14 -2 -11 -10 q6 -4 11 10 q5 -14 11 -10 q3 8 -11 10z" fill="#FFD45C"></path>',
+    pupazzo: '<circle cx="24" cy="33" r="13" fill="#FFFFFF" stroke="#7FA9C9" stroke-width="2"></circle><circle cx="24" cy="14" r="9" fill="#FFFFFF" stroke="#7FA9C9" stroke-width="2"></circle><circle cx="21" cy="13" r="1.6" fill="#3B1024"></circle><circle cx="27" cy="13" r="1.6" fill="#3B1024"></circle><path d="M24 16 l7 2 l-7 1z" fill="#F26B4F"></path>',
+    fuochi: '<g stroke="#5B3FC4" stroke-width="4" stroke-linecap="round"><path d="M24 4 v10 M24 34 v10 M4 24 h10 M34 24 h10 M10 10 l7 7 M31 31 l7 7 M38 10 l-7 7 M17 31 l-7 7"></path></g>',
+    stella: '<path d="M24 3 l6 14 15 1 -11 10 3 15 -13 -8 -13 8 3 -15 -11 -10 15 -1z" fill="#FFD45C"></path>',
+    calza: '<path d="M14 6 h18 v20 q0 5 5 8 q6 5 0 10 q-6 4 -14 -1 q-9 -5 -9 -13z" fill="#C22F4E"></path><rect x="11" y="4" width="24" height="10" rx="5" fill="#FFFFFF" stroke="#C22F4E" stroke-width="2"></rect>'
+  };
+  var NAT_SCENA = '<svg class="nat-scena" viewBox="0 24 312 148" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path d="M-900 142H1V190H-900zM311 130H1200V190H311z" fill="#FFFFFF"></path><rect width="312" height="190" fill="#FBD9DE"></rect><g transform="translate(40 38) rotate(0)" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(0)"><path d="M0 0V-14 M-3.9 -12.0L0 -8.1L3.9 -12.0"></path></g><g transform="rotate(60)"><path d="M0 0V-14 M-3.9 -12.0L0 -8.1L3.9 -12.0"></path></g><g transform="rotate(120)"><path d="M0 0V-14 M-3.9 -12.0L0 -8.1L3.9 -12.0"></path></g><g transform="rotate(180)"><path d="M0 0V-14 M-3.9 -12.0L0 -8.1L3.9 -12.0"></path></g><g transform="rotate(240)"><path d="M0 0V-14 M-3.9 -12.0L0 -8.1L3.9 -12.0"></path></g><g transform="rotate(300)"><path d="M0 0V-14 M-3.9 -12.0L0 -8.1L3.9 -12.0"></path></g></g><g transform="translate(120 28) rotate(0)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(0)"><path d="M0 0V-9 M-2.5 -7.7L0 -5.2L2.5 -7.7"></path></g><g transform="rotate(60)"><path d="M0 0V-9 M-2.5 -7.7L0 -5.2L2.5 -7.7"></path></g><g transform="rotate(120)"><path d="M0 0V-9 M-2.5 -7.7L0 -5.2L2.5 -7.7"></path></g><g transform="rotate(180)"><path d="M0 0V-9 M-2.5 -7.7L0 -5.2L2.5 -7.7"></path></g><g transform="rotate(240)"><path d="M0 0V-9 M-2.5 -7.7L0 -5.2L2.5 -7.7"></path></g><g transform="rotate(300)"><path d="M0 0V-9 M-2.5 -7.7L0 -5.2L2.5 -7.7"></path></g></g><g transform="translate(196 46) rotate(0)" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(0)"><path d="M0 0V-13 M-3.6 -11.2L0 -7.5L3.6 -11.2"></path></g><g transform="rotate(60)"><path d="M0 0V-13 M-3.6 -11.2L0 -7.5L3.6 -11.2"></path></g><g transform="rotate(120)"><path d="M0 0V-13 M-3.6 -11.2L0 -7.5L3.6 -11.2"></path></g><g transform="rotate(180)"><path d="M0 0V-13 M-3.6 -11.2L0 -7.5L3.6 -11.2"></path></g><g transform="rotate(240)"><path d="M0 0V-13 M-3.6 -11.2L0 -7.5L3.6 -11.2"></path></g><g transform="rotate(300)"><path d="M0 0V-13 M-3.6 -11.2L0 -7.5L3.6 -11.2"></path></g></g><g transform="translate(272 30) rotate(0)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(0)"><path d="M0 0V-11 M-3.1 -9.5L0 -6.4L3.1 -9.5"></path></g><g transform="rotate(60)"><path d="M0 0V-11 M-3.1 -9.5L0 -6.4L3.1 -9.5"></path></g><g transform="rotate(120)"><path d="M0 0V-11 M-3.1 -9.5L0 -6.4L3.1 -9.5"></path></g><g transform="rotate(180)"><path d="M0 0V-11 M-3.1 -9.5L0 -6.4L3.1 -9.5"></path></g><g transform="rotate(240)"><path d="M0 0V-11 M-3.1 -9.5L0 -6.4L3.1 -9.5"></path></g><g transform="rotate(300)"><path d="M0 0V-11 M-3.1 -9.5L0 -6.4L3.1 -9.5"></path></g></g><g transform="translate(150 78) rotate(0)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(0)"><path d="M0 0V-8 M-2.2 -6.9L0 -4.6L2.2 -6.9"></path></g><g transform="rotate(60)"><path d="M0 0V-8 M-2.2 -6.9L0 -4.6L2.2 -6.9"></path></g><g transform="rotate(120)"><path d="M0 0V-8 M-2.2 -6.9L0 -4.6L2.2 -6.9"></path></g><g transform="rotate(180)"><path d="M0 0V-8 M-2.2 -6.9L0 -4.6L2.2 -6.9"></path></g><g transform="rotate(240)"><path d="M0 0V-8 M-2.2 -6.9L0 -4.6L2.2 -6.9"></path></g><g transform="rotate(300)"><path d="M0 0V-8 M-2.2 -6.9L0 -4.6L2.2 -6.9"></path></g></g><path d="M0 142 Q90 112 180 138 T312 130 V190 H0Z" fill="#FFFFFF"></path><g transform="translate(56 148) scale(1)"><rect x="-5" y="-12" width="10" height="14" fill="#7A4A2A"></rect><path d="M0 -96 L24 -58 H12 L32 -30 H18 L38 -8 H-38 L-18 -30 H-32 L-12 -58 H-24Z" fill="#1E6B52"></path><path d="M0 -96 L13 -75 Q6 -69 0 -75 Q-6 -69 -13 -75Z" fill="#FFFFFF"></path></g><g transform="translate(104 156) scale(0.7)"><rect x="-5" y="-12" width="10" height="14" fill="#7A4A2A"></rect><path d="M0 -96 L24 -58 H12 L32 -30 H18 L38 -8 H-38 L-18 -30 H-32 L-12 -58 H-24Z" fill="#1E6B52"></path><path d="M0 -96 L13 -75 Q6 -69 0 -75 Q-6 -69 -13 -75Z" fill="#FFFFFF"></path></g><g transform="translate(270 150) scale(0.85)"><rect x="-5" y="-12" width="10" height="14" fill="#7A4A2A"></rect><path d="M0 -96 L24 -58 H12 L32 -30 H18 L38 -8 H-38 L-18 -30 H-32 L-12 -58 H-24Z" fill="#1E6B52"></path><path d="M0 -96 L13 -75 Q6 -69 0 -75 Q-6 -69 -13 -75Z" fill="#FFFFFF"></path></g><g><circle cx="190" cy="142" r="27" fill="#FFFFFF" stroke="#D9A5B0" stroke-width="3"></circle><circle cx="190" cy="100" r="19" fill="#FFFFFF" stroke="#D9A5B0" stroke-width="3"></circle><path d="M172 113 Q190 124 208 113 l2 9 Q190 132 170 122Z" fill="#C22F4E"></path><path d="M200 120 l12 24 -10 4 -8 -24z" fill="#C22F4E"></path><circle cx="183" cy="97" r="2.5" fill="#3B1024"></circle><circle cx="197" cy="97" r="2.5" fill="#3B1024"></circle><path d="M190 101 l15 4 -15 3z" fill="#F26B4F"></path><rect x="170" y="80" width="40" height="6" rx="3" fill="#3B1024"></rect><rect x="177" y="58" width="26" height="24" rx="3" fill="#3B1024"></rect><rect x="177" y="74" width="26" height="5" fill="#FFD45C"></rect><circle cx="190" cy="140" r="3" fill="#3B1024"></circle><circle cx="190" cy="152" r="3" fill="#3B1024"></circle></g></svg>';
+  function natAttivo() {
+    var n = S.dati && S.dati.natale;
+    return !!(n && n.giorni && oggi() >= n.dal && oggi() <= n.al);
+  }
+  function natCompito(id) { return elencoCompiti().filter(function (c) { return c.id === id; })[0]; }
+  function natGiorni() { return S.dati.natale.giorni.filter(function (g) { return g.compito && natCompito(g.compito); }); }
+  function fiocco(x, y, r, colore) {
+    var a = '';
+    for (var k = 0; k < 6; k++) a += '<g transform="rotate(' + k * 60 + ')"><path d="M0 0V-20M-6 -17L0 -11L6 -17"></path></g>';
+    return '<svg class="nat-fiocco" style="left:' + x + '%;top:' + y + 'px" width="' + r * 2 + '" height="' + r * 2 + '" viewBox="-23 -23 46 46" fill="none" stroke="' + colore + '" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">' + a + '</svg>';
+  }
+  function natSfondo() {
+    var B = '#FFFFFF', R = '#EFA3B0', h = '', lc = ['#FFD45C', '#1E6B52', '#C22F4E', '#5B3FC4', '#F26B4F'], luci = '';
+    [[42.4, 62, 24, B], [48.7, 98, 13, R], [53.9, 56, 17, R], [59.3, 94, 20, B], [67.8, 104, 14, R]].forEach(function (f) { h += fiocco(f[0], f[1], f[2], f[3]).replace('nat-fiocco', 'nat-fiocco alto'); });
+    for (var i = 0; i < 6; i++) {
+      h += fiocco(1.7, 150 + i * 106, i % 2 ? 11 : 14, i % 2 ? R : B) + fiocco(98.3, 112 + i * 106, i % 2 ? 11 : 14, i % 2 ? R : B);
+    }
+    for (var j = 0; j < 5; j++) {
+      var x0 = j * 147.5;
+      luci += '<path d="M' + x0 + ' 4Q' + (x0 + 73.75) + ' 26 ' + (x0 + 147.5) + ' 4" fill="none" stroke="#1E6B52" stroke-width="3"></path>' +
+        [[0.2, 18], [0.5, 22], [0.8, 18]].map(function (l, k) { return '<ellipse cx="' + (x0 + 147.5 * l[0]) + '" cy="' + l[1] + '" rx="5" ry="7" fill="' + lc[(j * 3 + k) % 5] + '"></ellipse>'; }).join('');
+    }
+    return '<div class="nat-sfondo" aria-hidden="true">' +
+      '<svg class="nat-neve" viewBox="0 0 1180 64" preserveAspectRatio="none"><path d="M0 14Q220 -26 480 16T900 8T1180 0V64H0Z" fill="#FFFFFF"></path></svg>' + h +
+      '<svg class="nat-fiocco alto" style="left:64.5%;top:70px" width="60" height="70" viewBox="-20 -30 60 76"><g transform="rotate(14)"><path d="M0 36V-8a13 13 0 0 1 26 0v5" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"></path><path d="M0 36V-8a13 13 0 0 1 26 0v5" fill="none" stroke="#C22F4E" stroke-width="11" stroke-dasharray="8 9"></path></g></svg>' +
+      '<svg width="100%" height="32" style="position:absolute;left:0;top:0"><defs><pattern id="natLuci" width="737.5" height="32" patternUnits="userSpaceOnUse">' + luci + '</pattern></defs><rect width="100%" height="32" fill="url(#natLuci)"></rect></svg></div>';
+  }
+  function natCasella(g, scelto) {
+    var d = daStr(g.data);
+    var testa = '<span class="nat-testa"><b>' + d.getDate() + ' ' + MESI[d.getMonth()].slice(0, 3) + '</b><span>' + GIORNI[d.getDay()].slice(0, 3) + (g.data === oggi() ? ' <em>oggi</em>' : '') + '</span></span>';
+    var c = g.compito && natCompito(g.compito);
+    if (c) {
+      var f = compitoFatto(c);
+      return '<button class="nat-casella compito-nat' + (f ? ' fatta' : '') + '" data-a="natGiorno" data-g="' + g.data + '" aria-pressed="' + (scelto === g.data) + '">' + testa +
+        '<span class="nat-sotto"><b>' + esc(nomeMateria(c.materia)) + '</b><span>' + (f ? 'fatto' : 'da fare') + '</span></span></button>';
+    }
+    return '<div class="nat-casella">' + testa + '<span class="nat-piede"><b>' + esc(g.nome || 'Libero') + '</b><svg width="44" height="44" viewBox="0 0 48 48" aria-hidden="true">' + (NAT_ICONE[g.icona] || NAT_ICONE.stella) + '</svg></span></div>';
+  }
+  VISTE.natale = function () {
+    var n = S.dati.natale, giorni = natGiorni();
+    var nel = {}; giorni.forEach(function (g) { nel[g.compito] = true; });
+    var fatti = giorni.filter(function (g) { return compitoFatto(natCompito(g.compito)); }).length;
+    var finito = giorni.length && fatti === giorni.length;
+    if (!S.natGiorno && giorni.length) {
+      var primo = giorni.filter(function (g) { return g.data === oggi(); })[0] || giorni.filter(function (g) { return !compitoFatto(natCompito(g.compito)); })[0] || giorni[0];
+      S.natGiorno = primo.data;
+    }
+    var scelto = giorni.filter(function (g) { return g.data === S.natGiorno; })[0];
+    var tutti = elencoCompiti();
+    var indietro = tutti.filter(function (c) { return !nel[c.id] && c.consegna <= oggi() && c.consegna >= piuGiorni(oggi(), -7) && !compitoFatto(c); });
+    var dopo = tutti.filter(function (c) { return !nel[c.id] && c.consegna > oggi(); });
+    var altriFatti = dopo.filter(compitoFatto).length;
+
+    var rip = store.ripFatto !== oggi() && ripassoPronto().length
+      ? '<button class="btn giallo piccolo" data-a="ripasso">Ripasso lampo, ' + cfg('minutiRipasso', 3) + ' minuti</button>' : '';
+    var head = '<div class="row between wrap" style="align-items:flex-start"><div class="col" style="gap:6px"><h1 class="nat-titolo">' + esc(conNome('Buone feste', '!')) + '</h1>' +
+      '<p style="font-size:19px;color:#6B2A40">' + (finito ? 'Hai finito tutti i compiti del calendario.' : 'Apri la casella del giorno e guarda cosa c\'è da fare.') + '</p></div>' +
+      '<div class="row wrap">' + rip + '<button class="nat-btn" data-a="settimana">La mia settimana</button><button class="nat-btn chiaro" data-a="registro">Per papà</button></div></div>';
+
+    var scheda;
+    if (S.natAltri || !scelto) {
+      var ultima = '', elenco = '';
+      dopo.forEach(function (c) {
+        if (c.consegna !== ultima) { ultima = c.consegna; elenco += '<p class="label" style="margin-top:14px">Per ' + esc(fmtData(c.consegna).toLowerCase()) + '</p>'; }
+        elenco += rigaCompito(c);
+      });
+      scheda = '<div class="nat-scheda"><h2 class="subtitle" style="font-size:26px">Altri compiti</h2><div class="nat-elenco">' +
+        (indietro.length ? '<p class="label">Rimasti indietro</p>' + indietro.map(rigaCompito).join('') : '') + elenco + '</div>' +
+        (scelto ? '<button class="nat-btn grande" data-a="natChiudi">Torna al calendario</button>' : '') + '</div>';
+    } else {
+      var c = natCompito(scelto.compito), f = compitoFatto(c);
+      scheda = '<div class="nat-scheda"><span class="nat-data">' + esc(fmtData(scelto.data)) + '</span><h2 class="nat-materia">' + esc(nomeMateria(c.materia)) + '</h2>' +
+        '<p style="font-size:20px;line-height:1.4">' + esc(c.testo) + '</p>' + (c.nota ? '<p class="muted" style="font-size:17px;line-height:1.35">' + esc(c.nota) + '</p>' : '') + NAT_SCENA +
+        (c.sessione && sessione(c.sessione) ? '<button class="btn primario piccolo" data-a="studia" data-s="' + esc(c.sessione) + '">Studia con l\'app</button>' : '') +
+        '<button class="nat-btn grande' + (f ? ' fatto' : '') + '" data-a="natFatto" data-id="' + esc(c.id) + '" aria-pressed="' + f + '">' + (f ? 'Fatto, brava!' : 'Segna come fatto') + '</button>' +
+        '<span style="font-size:17px;color:#6B2A40;text-align:center">' + fatti + ' compiti fatti su ' + giorni.length + '</span></div>';
+    }
+    var ver = prossimeVerifiche(40).filter(function (v) { return v.data > n.al; }).slice(0, 3);
+    var rientro = '<div class="nat-rientro">' + (ver.length ? '<h2>Verifiche al rientro</h2>' + ver.map(function (v) {
+      var d = daStr(v.data);
+      return '<span>' + d.getDate() + ' ' + MESI[d.getMonth()] + ': ' + esc(v.materia) + ', ' + esc(minuscola(v.cosa.replace(/\s*\(sul registro.*\)$/, '')).replace(/^stati/, 'Stati')) + '</span>';
+    }).join('') : '') +
+      (dopo.length || indietro.length ? '<button data-a="natAltri" aria-pressed="' + !!S.natAltri + '">Altri compiti: ' + (dopo.length - altriFatti + indietro.length) + ' da fare</button>' : '') + '</div>';
+
+    return natSfondo() + '<div class="screen nat">' + head + '<div class="nat-griglia"><div class="nat-calendario"><svg class="nat-bordo" viewBox="20 8 700 44" preserveAspectRatio="none" aria-hidden="true"><path d="M26 34 Q28 14 60 14 H680 Q712 14 716 34 Q712 46 700 36 Q680 28 664 36 Q650 44 636 34 Q560 26 520 34 Q504 46 490 34 Q420 26 370 34 Q352 44 338 34 Q270 26 230 34 Q214 46 200 34 Q150 26 110 34 Q96 42 84 36 Q60 28 46 40 Q30 48 26 34Z" fill="#FFFFFF"></path></svg>' +
+      '<svg class="nat-agrifoglio" width="70" height="34" viewBox="-35 -16 70 34" aria-hidden="true"><path d="M0 4 Q-12 -14 -32 -8 Q-28 0 -34 6 Q-16 14 0 4Z M0 4 Q12 -14 32 -8 Q28 0 34 6 Q16 14 0 4Z" fill="#1E6B52"></path><circle cx="-5" cy="6" r="6" fill="#C22F4E"></circle><circle cx="6" cy="6" r="6" fill="#C22F4E"></circle><circle cx="0" cy="-3" r="6" fill="#C22F4E"></circle></svg>' +
+      n.giorni.map(function (g) { return natCasella(g, S.natAltri ? '' : S.natGiorno); }).join('') + '</div><div class="nat-lato">' + scheda + rientro + '</div></div></div>';
   };
 
   VISTE.sessione = function () {
@@ -700,6 +801,18 @@
     if (nuovo && store.fatti[d.id]) nuovo.classList.add('pop');
     void b;
   };
+  AZ.natGiorno = function (d) { S.natGiorno = d.g; S.natAltri = false; render(); };
+  AZ.natAltri = function () { S.natAltri = !S.natAltri; render(); };
+  AZ.natChiudi = function () { S.natAltri = false; render(); };
+  AZ.natFatto = function (d) {
+    AZ.spunta(d);
+    var tutti = natGiorni().every(function (g) { return compitoFatto(natCompito(g.compito)); });
+    if (store.fatti[d.id] && tutti) {
+      $fx.innerHTML = '<div class="fx-msg rise"><span class="fx-stella-grande spinin">' + svgStella(64, '#2B1B4A') + '</span><b>' + esc(conNome('Compiti finiti', '!')) + '</b><span>Adesso solo vacanza.</span></div>';
+      suona(SUONO_STELLA);
+      pulisciFx(3200);
+    }
+  };
   AZ.apri = function (d) { S.aperti = S.aperti || {}; S.aperti[d.g] = !S.aperti[d.g]; render(); };
   AZ.studia = function (d) { S.sessId = d.s; vai('sessione'); };
   AZ.vediRisultato = function () { if (prog(S.sessId).quiz) vai('risultato'); };
@@ -872,7 +985,11 @@
     if (el.hasAttribute('data-k')) { p.parole[+el.getAttribute('data-k')] = el.value; salva(); }
     if (el.getAttribute('data-campo') === 'ipotesi') { p.ipotesi = el.value; salva(); }
   });
-  document.addEventListener('visibilitychange', function () { if (!document.hidden) aggiornaTimer(); });
+  document.addEventListener('visibilitychange', function () {
+    if (document.hidden) return;
+    aggiornaTimer();
+    if (S.view === 'oggi' && S.reso !== oggi()) { S.natGiorno = null; render(); }
+  });
 
   if ('serviceWorker' in navigator && location.protocol === 'https:') {
     navigator.serviceWorker.register('sw.js').catch(function () { /* non essenziale */ });

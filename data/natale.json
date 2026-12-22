@@ -1,0 +1,22 @@
+{
+  "dal": "2026-12-22",
+  "al": "2027-01-07",
+  "giorni": [
+    {"data": "2026-12-23", "compito": "2027-01-08-tecnologia-proiezioni"},
+    {"data": "2026-12-24", "nome": "Vigilia", "icona": "albero"},
+    {"data": "2026-12-25", "nome": "Natale", "icona": "regalo"},
+    {"data": "2026-12-26", "nome": "Santo Stefano", "icona": "pupazzo"},
+    {"data": "2026-12-27", "compito": "2027-01-08-francese-ripasso"},
+    {"data": "2026-12-28", "compito": "2027-01-08-francese-ilfaut"},
+    {"data": "2026-12-29", "compito": "2027-01-08-francese-esercizi-103"},
+    {"data": "2026-12-30", "compito": "2027-01-08-francese-esercizi-176"},
+    {"data": "2026-12-31", "nome": "San Silvestro", "icona": "fuochi"},
+    {"data": "2027-01-01", "nome": "Capodanno", "icona": "stella"},
+    {"data": "2027-01-02", "compito": "2027-01-08-musica-caparezza"},
+    {"data": "2027-01-03", "compito": "2027-01-08-musica-deandre"},
+    {"data": "2027-01-04", "compito": "2027-01-08-grammatica"},
+    {"data": "2027-01-05", "nome": "Libero", "icona": "pupazzo"},
+    {"data": "2027-01-06", "nome": "Epifania", "icona": "calza"},
+    {"data": "2027-01-07", "nome": "Ultimo giorno", "icona": "stella"}
+  ]
+}
