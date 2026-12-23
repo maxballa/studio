@@ -141,10 +141,10 @@
     window.scrollTo(0, 0);
   }
   function render() {
-    document.body.className = S.view === 'pausa' ? 'pausa' : S.view === 'oggi' && natAttivo() ? 'natale' : '';
+    document.body.className = S.view === 'pausa' ? 'pausa' : natVista() ? 'natale' : '';
     S.reso = oggi();
     var f = VISTE[S.view];
-    $app.innerHTML = f ? f() : '';
+    $app.innerHTML = (natVista() && S.view !== 'oggi' ? natSfondo(true) : '') + (f ? f() : '');
     if (S.view === 'lettura' || S.view === 'pausa' || S.view === 'ripasso') aggiornaTimer();
   }
   function toast(testo) {
@@ -409,6 +409,8 @@
     var n = S.dati && S.dati.natale;
     return !!(n && n.giorni && oggi() >= n.dal && oggi() <= n.al);
   }
+  // il tema copre schermata iniziale, settimana e registro; lo studio guidato resta com'è
+  function natVista() { return natAttivo() && ['oggi', 'settimana', 'registro'].indexOf(S.view) >= 0; }
   function natCompito(id) { return elencoCompiti().filter(function (c) { return c.id === id; })[0]; }
   function natGiorni() { return S.dati.natale.giorni.filter(function (g) { return g.compito && natCompito(g.compito); }); }
   function fiocco(x, y, r, colore) {
@@ -416,9 +418,9 @@
     for (var k = 0; k < 6; k++) a += '<g transform="rotate(' + k * 60 + ')"><path d="M0 0V-20M-6 -17L0 -11L6 -17"></path></g>';
     return '<svg class="nat-fiocco" style="left:' + x + '%;top:' + y + 'px" width="' + r * 2 + '" height="' + r * 2 + '" viewBox="-23 -23 46 46" fill="none" stroke="' + colore + '" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">' + a + '</svg>';
   }
-  function natSfondo() {
+  function natSfondo(soloBordi) {
     var B = '#FFFFFF', R = '#EFA3B0', h = '', lc = ['#FFD45C', '#1E6B52', '#C22F4E', '#5B3FC4', '#F26B4F'], luci = '';
-    [[42.4, 62, 24, B], [48.7, 98, 13, R], [53.9, 56, 17, R], [59.3, 94, 20, B], [67.8, 104, 14, R]].forEach(function (f) { h += fiocco(f[0], f[1], f[2], f[3]).replace('nat-fiocco', 'nat-fiocco alto'); });
+    if (!soloBordi) [[42.4, 62, 24, B], [48.7, 98, 13, R], [53.9, 56, 17, R], [59.3, 94, 20, B], [67.8, 104, 14, R]].forEach(function (f) { h += fiocco(f[0], f[1], f[2], f[3]).replace('nat-fiocco', 'nat-fiocco alto'); });
     for (var i = 0; i < 6; i++) {
       h += fiocco(1.7, 150 + i * 106, i % 2 ? 11 : 14, i % 2 ? R : B) + fiocco(98.3, 112 + i * 106, i % 2 ? 11 : 14, i % 2 ? R : B);
     }
@@ -427,9 +429,9 @@
       luci += '<path d="M' + x0 + ' 4Q' + (x0 + 73.75) + ' 26 ' + (x0 + 147.5) + ' 4" fill="none" stroke="#1E6B52" stroke-width="3"></path>' +
         [[0.2, 18], [0.5, 22], [0.8, 18]].map(function (l, k) { return '<ellipse cx="' + (x0 + 147.5 * l[0]) + '" cy="' + l[1] + '" rx="5" ry="7" fill="' + lc[(j * 3 + k) % 5] + '"></ellipse>'; }).join('');
     }
-    return '<div class="nat-sfondo" aria-hidden="true">' +
+    return '<div class="nat-sfondo no-print" aria-hidden="true">' +
       '<svg class="nat-neve" viewBox="0 0 1180 64" preserveAspectRatio="none"><path d="M0 14Q220 -26 480 16T900 8T1180 0V64H0Z" fill="#FFFFFF"></path></svg>' + h +
-      '<svg class="nat-fiocco alto" style="left:64.5%;top:70px" width="60" height="70" viewBox="-20 -30 60 76"><g transform="rotate(14)"><path d="M0 36V-8a13 13 0 0 1 26 0v5" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"></path><path d="M0 36V-8a13 13 0 0 1 26 0v5" fill="none" stroke="#C22F4E" stroke-width="11" stroke-dasharray="8 9"></path></g></svg>' +
+      (soloBordi ? '' : '<svg class="nat-fiocco alto" style="left:64.5%;top:70px" width="60" height="70" viewBox="-20 -30 60 76"><g transform="rotate(14)"><path d="M0 36V-8a13 13 0 0 1 26 0v5" fill="none" stroke="#FFFFFF" stroke-width="11" stroke-linecap="round"></path><path d="M0 36V-8a13 13 0 0 1 26 0v5" fill="none" stroke="#C22F4E" stroke-width="11" stroke-dasharray="8 9"></path></g></svg>') +
       '<svg width="100%" height="32" style="position:absolute;left:0;top:0"><defs><pattern id="natLuci" width="737.5" height="32" patternUnits="userSpaceOnUse">' + luci + '</pattern></defs><rect width="100%" height="32" fill="url(#natLuci)"></rect></svg></div>';
   }
   function natCasella(g, scelto) {
@@ -988,7 +990,7 @@
   document.addEventListener('visibilitychange', function () {
     if (document.hidden) return;
     aggiornaTimer();
-    if (S.view === 'oggi' && S.reso !== oggi()) { S.natGiorno = null; render(); }
+    if (['oggi', 'settimana', 'registro'].indexOf(S.view) >= 0 && S.reso !== oggi()) { S.natGiorno = null; render(); }
   });
 
   if ('serviceWorker' in navigator && location.protocol === 'https:') {

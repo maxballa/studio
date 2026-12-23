@@ -235,10 +235,11 @@ p { margin: 0; }
 @media (prefers-reduced-motion: reduce) { .burst, .fall, .spinin, .pop, .rise, .rise2, .toast { animation: none; } .barra .riempi, .barra .stella, .cerchio circle { transition: none; } }
 
 /* tema di Natale */
-body.natale { --bg: #FBD9DE; --ink: #3B1024; background: #FBD9DE; color: #3B1024; }
+body.natale { --bg: #FBD9DE; --ink: #3B1024; --muted: #6B4A58; --viola: #8E1F3F; --viola-scuro: #5E1229; --viola-chiaro: #FDEBEE; --line: #FBE3E7; --line-2: #E9B4BE; --shadow: #EFA3B0; background: #FBD9DE; color: #3B1024; }
 .nat-sfondo { position: fixed; inset: 0; pointer-events: none; overflow: hidden; }
 .nat-fiocco { position: absolute; transform: translate(-50%, -50%); }
 .nat-neve { position: absolute; left: 0; bottom: 0; width: 100%; height: 64px; }
+body.natale .screen { padding-top: max(40px, env(safe-area-inset-top)); }
 .screen.nat { gap: 26px; padding-top: max(36px, env(safe-area-inset-top)); min-height: min(100dvh, 830px); }
 .nat-titolo { font-size: clamp(34px, 4vw, 46px); font-weight: 700; color: #8E1F3F; }
 .nat-btn { border: 0; border-radius: 999px; min-height: 48px; padding: 0 22px; font-family: var(--titoli); font-size: 18px; font-weight: 600; background: #8E1F3F; color: #fff; }
@@ -289,7 +290,7 @@ body.natale { --bg: #FBD9DE; --ink: #3B1024; background: #FBD9DE; color: #3B1024
 
 /* stampa registro */
 @media print {
-  body, html { background: #fff; }
+  body, html, body.natale { background: #fff; }
   .no-print { display: none !important; }
   .card, .stat { box-shadow: none; border: 1px solid #ddd; }
   .screen { padding: 0; min-height: 0; }
