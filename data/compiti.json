@@ -1,31 +1,5 @@
 {
   "compiti": [
-    { "id": "2026-11-30-geografia-spagna", "consegna": "2026-11-30", "materia": "Geografia", "tipo": "scritto", "testo": "Completare il lavoro sulla Spagna" },
-    { "id": "2026-11-30-geografia-stati", "consegna": "2026-11-30", "materia": "Geografia", "tipo": "scritto", "testo": "Carta d'identità e bandiera di Andorra e del Portogallo", "nota": "Portare il quaderno con gli Stati." },
-    { "id": "2026-11-30-geometria", "consegna": "2026-11-30", "materia": "Geometria", "tipo": "scritto", "testo": "Problemi sul quaderno: pag. 270 n. 153, pag. 268 n. 134 e 135, pag. 262 n. 69" },
-
-    { "id": "2026-12-01-musica-letitbe", "consegna": "2026-12-01", "materia": "Musica", "tipo": "pratica", "testo": "Ristudiare meglio il brano a 2 voci di Let it be" },
-    { "id": "2026-12-01-musica-moonriver", "consegna": "2026-12-01", "materia": "Musica", "tipo": "pratica", "testo": "Studiare ritmo e melodia del brano nuovo, Moon River" },
-    { "id": "2026-12-01-francese-dialogo", "consegna": "2026-12-01", "materia": "Francese", "tipo": "scritto", "testo": "Dialogo di pag. 94: ascoltarlo più volte, copiare e tradurre la prima parte", "nota": "Sul quaderno, nella parte degli esercizi (exercices), con il foglio diviso a metà." },
-    { "id": "2026-12-01-francese-esercizi", "consegna": "2026-12-01", "materia": "Francese", "tipo": "scritto", "testo": "Esercizi pag. 95 n. 2 e pag. 177 n. 1" },
-
-    { "id": "2026-12-02-scienze-verifica", "consegna": "2026-12-02", "materia": "Scienze", "tipo": "studio", "testo": "Verifica di scienze sull'unità 1, dall'atomo ai legami chimici", "sessione": "scienze-u1-verifica-5-22" },
-    { "id": "2026-12-02-geometria", "consegna": "2026-12-02", "materia": "Geometria", "tipo": "scritto", "testo": "Problemi pag. 268 n. 140 e 141" },
-
-    { "id": "2026-12-03-arte-verifica", "consegna": "2026-12-03", "materia": "Arte", "tipo": "studio", "testo": "Verifica di storia dell'arte: paleocristiano, bizantino, romanico", "sessione": "arte-verifica-paleo-biz-romanico", "nota": "Paleocristiano: pag. 102 primi due paragrafi e i simboli (documento su Classroom), soprattutto acrostico e monogramma, pavone, pellicano, colomba. Bizantino: riconoscere dentro e fuori Mausoleo di Galla Placidia, Sant'Apollinare, San Vitale; spiegare perché fuori sono povere e dentro ricche, perché tutto diventa bidimensionale, la differenza tra il mausoleo e le due basiliche. Romanico: pag. 124 tutta, 126 (la 125 aiuta a capire); riconoscere dentro e fuori Sant'Ambrogio a Milano, San Geminiano a Modena, San Marco a Venezia; a cosa servono le figure; descrivere e confrontare Adamo ed Eva di Wiligelmo e la Deposizione di Antelami." },
-    { "id": "2026-12-03-arte-disegni", "consegna": "2026-12-03", "materia": "Arte", "tipo": "pratica", "testo": "Esercitarsi a disegnare basilica paleocristiana e cattedrale romanica con i nomi delle parti", "nota": "Anche le tipologie di facciata romanica, come sul quaderno." },
-    { "id": "2026-12-03-storia-studio", "consegna": "2026-12-03", "materia": "Storia", "tipo": "studio", "testo": "Studiare fino a pag. 14 del volume di seconda", "nota": "Portare solo ed esclusivamente il volume di seconda." },
-    { "id": "2026-12-03-aritmetica", "consegna": "2026-12-03", "materia": "Aritmetica", "tipo": "scritto", "testo": "Esercizi pag. A418 n. 286 e 291, pag. A420 n. 310 e 313" },
-
-    { "id": "2026-12-04-tecnologia-impianti", "consegna": "2026-12-04", "materia": "Tecnologia", "tipo": "studio", "testo": "Studiare l'impianto elettrico e del gas da pag. 175 a pag. 178" },
-    { "id": "2026-12-04-tecnologia-questionario", "consegna": "2026-12-04", "materia": "Tecnologia", "tipo": "scritto", "testo": "Rispondere alle ultime domande del questionario, dalla 11 alla 19" },
-    { "id": "2026-12-04-tecnologia-solidi", "consegna": "2026-12-04", "materia": "Tecnologia", "tipo": "pratica", "testo": "Finire piramide e prisma a base pentagonale" },
-    { "id": "2026-12-04-musica-canzoni", "consegna": "2026-12-04", "materia": "Musica", "tipo": "scritto", "testo": "Cercare altre canzoni sull'11 settembre 2001 e fare la tabella come in classe", "nota": "Nella tabella: il punto esatto della canzone (minuti dall'inizio), le tue emozioni in quel punto, la traduzione in italiano del testo con sottolineata la frase di quel punto, come fa la musica a darti quell'emozione." },
-    { "id": "2026-12-04-francese-esercizi", "consegna": "2026-12-04", "materia": "Francese", "tipo": "scritto", "testo": "Esercizi pag. 95 n. 3, 4 e 5" },
-    { "id": "2026-12-04-francese-dialogo", "consegna": "2026-12-04", "materia": "Francese", "tipo": "scritto", "testo": "Finire di copiare e tradurre il dialogo di pag. 94" },
-    { "id": "2026-12-04-francese-lessico", "consegna": "2026-12-04", "materia": "Francese", "tipo": "studio", "testo": "Lessico \"En ville\" pag. 96: ascoltare, copiare, tradurre e studiare" },
-    { "id": "2026-12-04-grammatica","consegna": "2026-12-04", "materia": "Grammatica", "tipo": "scritto", "testo": "Volume di sintassi: pag. 33 n. 1, pag. 34 n. 5 e 6, pag. 35 n. 7 e 8, pag. 40 n. 4" },
-
     { "id": "2026-12-09-geometria-verifica", "consegna": "2026-12-09", "materia": "Geometria", "tipo": "studio", "testo": "Verifica di geometria sull'unità 7B, i triangoli" },
 
     { "id": "2026-12-10-geografia-interrogazione", "consegna": "2026-12-10", "materia": "Geografia", "tipo": "studio", "testo": "Interrogazione su Spagna e Portogallo", "sessione": "geografia-spagna-portogallo-interrogazione" },
@@ -81,6 +55,12 @@
     { "id": "2026-12-22-musica-moonriver", "consegna": "2026-12-22", "materia": "Musica", "tipo": "pratica", "testo": "Interrogazione su Moon River: studiare ancora bene il brano" },
     { "id": "2026-12-22-musica-note", "consegna": "2026-12-22", "materia": "Musica", "tipo": "scritto", "testo": "Scrivere a matita le note sulla fotocopia consegnata in classe" },
     { "id": "2026-12-22-musica-lovemetender", "consegna": "2026-12-22", "materia": "Musica", "tipo": "pratica", "testo": "Studiare il brano nuovo, Love me tender" },
+
+    { "id": "2027-01-07-storia-riforma", "consegna": "2027-01-07", "materia": "Storia", "tipo": "studio", "testo": "Studiare quanto spiegato sulla Riforma protestante, fino a pag. 37 compresa" },
+    { "id": "2027-01-07-aritmetica", "consegna": "2027-01-07", "materia": "Aritmetica", "tipo": "scritto", "testo": "Esercizi pag. 431 n. 476, 477, 481 e 482, pag. 432 dal n. 488 al 491, pag. 436 n. 22 e 25" },
+    { "id": "2027-01-07-scienze-esposizioni", "consegna": "2027-01-07", "materia": "Scienze", "tipo": "studio", "testo": "Esposizioni sugli elementi chimici", "nota": "Sul registro c'è solo il titolo. La stessa voce c'è anche mercoledì 13 gennaio." },
+    { "id": "2027-01-07-scienze-lettura", "consegna": "2027-01-07", "materia": "Scienze", "tipo": "studio", "testo": "Leggere da pag. 33 a pag. 37" },
+    { "id": "2027-01-07-scienze-domande", "consegna": "2027-01-07", "materia": "Scienze", "tipo": "scritto", "testo": "Rispondere sul quaderno alle domande \"A voce alta\" e \"Domande chiave\" (pag. 33-37)" },
 
     { "id": "2027-01-08-tecnologia-proiezioni", "consegna": "2027-01-08", "materia": "Tecnologia", "tipo": "scritto", "testo": "Finire sul quaderno gli esercizi sulle proiezioni ortogonali iniziati in classe", "nota": "Le slide sono su Classroom." },
     { "id": "2027-01-08-francese-ripasso", "consegna": "2027-01-08", "materia": "Francese", "tipo": "studio", "testo": "Ripassare le due forme interrogative a pag. 103" },
