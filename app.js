@@ -125,8 +125,8 @@
       return r.json();
     });
   }
-  Promise.all([carica('sessioni'), carica('orario'), carica('config'), carica('compiti').catch(function () { return { compiti: [] }; }), carica('natale').catch(function () { return null; })]).then(function (r) {
-    S.dati = { sessioni: r[0], orario: r[1], config: r[2], compiti: r[3], natale: r[4] };
+  Promise.all([carica('sessioni'), carica('orario'), carica('config'), carica('compiti').catch(function () { return { compiti: [] }; }), carica('natale').catch(function () { return null; }), carica('cartina').catch(function () { return null; }), carica('europa').catch(function () { return null; })]).then(function (r) {
+    S.dati = { sessioni: r[0], orario: r[1], config: r[2], compiti: r[3], natale: r[4], cartina: r[5], europa: r[6] };
     if (!store.fatti) store.fatti = {};
     vai('oggi');
   }).catch(function () {
@@ -304,6 +304,7 @@
       var testoBtn = pr.fine ? 'Rivedi' : fattiP ? 'Continua' : 'Studia con l\'app';
       studio = '<button class="btn primario piccolo" data-a="studia" data-s="' + esc(ss.id) + '">' + testoBtn + '</button>';
     }
+    if (c.cartina && cartina(c.cartina)) studio += '<button class="btn primario piccolo" data-a="cartina" data-c="' + esc(c.cartina) + '">Apri la cartina</button>';
     return '<div class="compito' + (fatto ? ' fatto' : '') + '">' +
       '<button class="spunta" data-a="spunta" data-id="' + esc(c.id) + '" aria-pressed="' + !!fatto + '" aria-label="' + (fatto ? 'Segna come da fare' : 'Segna come fatto') + '">' + ico('check', 24, '#fff', 3.2) + '</button>' +
       '<div class="testo"><span class="chip mini ' + classeMateria(c.materia) + '">' + esc(nomeMateria(c.materia)) + '</span><span class="t">' + esc(c.testo) + '</span>' +
@@ -776,8 +777,157 @@
       '<button class="link trasparente" data-a="azzera" style="color:#A8301A">Azzera tutti i progressi</button></div></div>';
   };
 
+  // ---------- esercizio sulla cartina (data/cartina.json: quali Stati; data/europa.json: forme, nomi e capitali) ----------
+  // Due modi: "trova" (tocca lo Stato sulla carta muta) e "nome" (dice a voce Stato e capitale, poi controlla).
+  var CART_MISTO = 15;
+  function cartina(id) {
+    if (!S.dati.cartina || !S.dati.europa) return null;
+    return S.dati.cartina.esercizi.filter(function (x) { return x.id === id; })[0] || null;
+  }
+  function cartStati(es) { return es.giri.reduce(function (a, g) { return a.concat(g.stati); }, []); }
+  function cartProg(id) {
+    if (!store.carta) store.carta = {};
+    if (!store.carta[id]) store.carta[id] = { giri: {}, rivedere: [] };
+    return store.carta[id];
+  }
+  function cartRivedere(es) {
+    var ok = cartStati(es);
+    return cartProg(es.id).rivedere.filter(function (k) { return ok.indexOf(k.split('|')[1]) >= 0; });
+  }
+  function cartRiquadro(stati) {
+    var E = S.dati.europa, r = [1e9, 1e9, -1e9, -1e9];
+    stati.forEach(function (k) {
+      var s = E.stati[k], b = k === 'RU' ? [s.c[0] - 60, s.c[1] - 60, s.c[0] + 60, s.c[1] + 60] : s.b;
+      r = [Math.min(r[0], b[0]), Math.min(r[1], b[1]), Math.max(r[2], b[2]), Math.max(r[3], b[3])];
+    });
+    var m = 35;
+    var x = Math.max(0, r[0] - m), y = Math.max(0, r[1] - m);
+    return [x, y, Math.min(E.w, r[2] + m) - x, Math.min(E.h, r[3] + m) - y];
+  }
+  // classi: { codice: 'scelto' | 'giusto' | 'altro' | 'fatto' }; tocca: se gli Stati si possono toccare
+  function cartMappa(stati, vista, classi, tocca, etichette) {
+    var E = S.dati.europa, k = Math.max(vista[2] / 640, vista[3] / 600);
+    var forme = '', punti = '', nomi = '';
+    Object.keys(E.stati).forEach(function (c) {
+      var s = E.stati[c], attivo = stati.indexOf(c) >= 0, cl = classi[c] ? ' ' + classi[c] : '';
+      var az = tocca && attivo ? ' data-a="cartTocca" data-k="' + c + '"' : '';
+      forme += '<path class="' + (attivo ? 'stato' + cl : 'fondo') + '" d="' + s.d + '"' + az + '></path>';
+      if (s.p && attivo) punti += '<g class="punto' + cl + '"' + az + '><circle class="presa" cx="' + s.c[0] + '" cy="' + s.c[1] + '" r="' + (15 * k) + '"></circle><circle class="segno" cx="' + s.c[0] + '" cy="' + s.c[1] + '" r="' + (6.5 * k) + '"></circle></g>';
+    });
+    (etichette || []).forEach(function (c) {
+      var s = E.stati[c], x = s.c[0], fine = x > vista[0] + vista[2] * 0.6;
+      nomi += (s.p ? '' : '<circle class="capitale" cx="' + x + '" cy="' + s.c[1] + '" r="' + (5 * k) + '"></circle>') +
+        '<text x="' + (x + (fine ? -12 : 12) * k) + '" y="' + (s.c[1] + 7 * k) + '" text-anchor="' + (fine ? 'end' : 'start') + '" style="font-size:' + (21 * k) + 'px;stroke-width:' + (5 * k) + 'px">' + esc(s.capitale) + '</text>';
+    });
+    return '<svg class="carta" viewBox="' + vista.join(' ') + '" role="img" aria-label="Carta muta dell\'Europa"><path class="fondo" d="' + E.sfondo + '"></path>' + forme + punti + nomi + '</svg>';
+  }
+  function cartTutta() { return [0, 0, S.dati.europa.w, S.dati.europa.h]; }
+
+  VISTE.cartina = function () {
+    var es = cartina(S.cartId), pr = cartProg(es.id), classi = {}, tutti = cartStati(es);
+    es.giri.forEach(function (g) {
+      var p = pr.giri[g.titolo] || {};
+      if (p.trova && p.nome) g.stati.forEach(function (k) { classi[k] = 'fatto'; });
+    });
+    function riga(titolo, n, g, p) {
+      function b(m, testo) {
+        return '<button class="link' + (p[m] ? ' cart-ok' : '') + '" data-a="cartGiro" data-g="' + g + '" data-m="' + m + '" aria-label="' + esc(testo + ': ' + titolo + (p[m] ? ', fatto' : '')) + '">' + (p[m] ? ico('check', 18, '#0B5A54', 3) + ' ' : '') + testo + '</button>';
+      }
+      return '<div class="cart-giro"><div class="col" style="gap:2px"><b>' + esc(titolo) + '</b><span class="muted small">' + n + '</span></div><div class="row wrap">' + b('trova', 'Trova') + b('nome', 'Nome e capitale') + '</div></div>';
+    }
+    var riv = cartRivedere(es).length;
+    return '<div class="screen"><div class="row between wrap"><button class="link" data-a="home">' + ico('indietro', 20) + ' Oggi</button><span class="chip geografia">Geografia</span></div>' +
+      '<h1 class="title">' + esc(es.titolo) + '</h1>' +
+      '<div class="cart-griglia"><div class="cart-riquadro">' + cartMappa(tutti, cartTutta(), classi, false) + '</div>' +
+      '<div class="card" style="gap:4px"><p style="font-size:18px;line-height:1.4;margin-bottom:6px"><b>Trova</b>: tocchi lo Stato sulla carta muta. <b>Nome e capitale</b>: li dici a voce alta, poi controlli.</p>' +
+      (riv ? '<button class="btn giallo piccolo" data-a="cartGiro" data-g="rivedi" style="margin-bottom:8px">Da rivedere: ' + riv + '</button>' : '') +
+      es.giri.map(function (g, i) { return riga(g.titolo, g.stati.length + ' Stati', i, pr.giri[g.titolo] || {}); }).join('') +
+      (tutti.length > CART_MISTO ? riga('Tutta l\'Europa', CART_MISTO + ' Stati a caso', 'tutta', pr.giri['*'] || {}) : '') + '</div></div></div>';
+  };
+
+  VISTE.cartGiro = function () {
+    var es = cartina(S.cartId), g = S.cart, E = S.dati.europa;
+    if (g.i >= g.lista.length) {
+      var riv = cartRivedere(es).length;
+      return '<div class="screen" style="align-items:center;justify-content:center;text-align:center;gap:24px"><span class="fx-stella-grande">' + svgStella(64, '#2B1B4A') + '</span><h1 class="big-title">' + esc(conNome('Giro fatto', '!')) + '</h1>' +
+        '<p style="font-size:22px">' + (riv ? 'Trovi quelli da ripetere nel pulsante "Da rivedere".' : 'Non hai Stati da rivedere.') + '</p><button class="btn primario" data-a="cartFine">Torna alla cartina</button></div>';
+    }
+    var it = g.lista[g.i], st = E.stati[it.k], classi = {}, corpo, etichette = [];
+    if (it.m === 'trova') {
+      if (!g.esito) {
+        if (g.scelto) classi[g.scelto] = 'scelto';
+        corpo = '<p class="muted" style="font-size:18px">Tocca sulla carta</p><h2 class="title">' + esc(st.nome) + '</h2>' +
+          '<button class="btn primario" data-a="cartConferma"' + (g.scelto ? '' : ' disabled') + '>È questo</button>';
+      } else {
+        classi[it.k] = 'giusto'; etichette = [it.k];
+        if (g.esito === 'no') classi[g.scelto] = 'altro';
+        corpo = '<h2 class="title">' + (g.esito === 'si' ? 'Sì, è ' : 'Guarda bene: ') + esc(st.nome) + '</h2>' +
+          (g.esito === 'no' ? '<p style="font-size:20px;line-height:1.4">Hai toccato <b>' + esc(E.stati[g.scelto].nome) + '</b>, in giallo. Quello che cercavi è in viola.' + (it.bis ? '' : ' Te lo richiedo alla fine del giro.') + '</p>' : '') +
+          '<div class="risposta"><span class="label">Capitale</span><span>' + esc(st.capitale) + '</span></div><button class="btn primario" data-a="cartAvanti">Avanti</button>';
+      }
+    } else {
+      classi[it.k] = 'giusto';
+      if (!g.esito) {
+        corpo = '<h2 class="title">Che Stato è? Qual è la capitale?</h2><p class="muted" style="font-size:18px">Rispondi a voce alta, poi controlla.</p><button class="btn giallo" data-a="cartMostra">Mostra la risposta</button>';
+      } else {
+        etichette = [it.k];
+        corpo = '<div class="risposta"><span class="label">Stato</span><b style="font-family:var(--titoli);font-size:28px">' + esc(st.nome) + '</b><span class="label" style="margin-top:8px">Capitale</span><b style="font-family:var(--titoli);font-size:28px">' + esc(st.capitale) + '</b></div>' +
+          '<div class="voti"><button class="voto si" data-a="cartVoto" data-v="si">Lo sapevo</button><button class="voto parte" data-a="cartVoto" data-v="parte">In parte</button><button class="voto no" data-a="cartVoto" data-v="no">Non ancora</button></div>';
+      }
+    }
+    var vista = g.intera || !g.zoom ? cartTutta() : cartRiquadro(g.stati);
+    return '<div class="screen"><div class="row between wrap"><button class="link" data-a="cartFine">' + ico('indietro', 20) + ' Cartina</button><span class="subtitle" style="font-size:20px">' + (it.bis ? 'Di nuovo, ' : '') + (g.i + 1) + ' di ' + g.lista.length + '</span></div>' +
+      '<div class="cart-griglia gioco"><div class="cart-riquadro">' + cartMappa(cartStati(es), vista, classi, it.m === 'trova' && !g.esito, etichette) +
+      '</div><div class="col" style="gap:20px"><div class="card" style="gap:18px" aria-live="polite">' + corpo + '</div>' +
+      (g.zoom ? '<button class="link indietro" data-a="cartZoom">' + (g.intera ? 'Avvicina la carta' : 'Vedi tutta l\'Europa') + '</button>' : '') + '</div></div></div>';
+  };
+
   // ---------- azioni ----------
   var AZ = {};
+  AZ.cartina = function (d) { S.cartId = d.c; S.cart = null; vai('cartina'); };
+  AZ.cartFine = function () { S.cart = null; vai('cartina'); };
+  AZ.cartGiro = function (d) {
+    var es = cartina(S.cartId), lista, stati, id;
+    if (d.g === 'rivedi') {
+      lista = mescola(cartRivedere(es)).slice(0, CART_MISTO).map(function (x) { var p = x.split('|'); return { m: p[0], k: p[1] }; });
+      stati = lista.map(function (x) { return x.k; }); id = null;
+    } else {
+      stati = d.g === 'tutta' ? mescola(cartStati(es)).slice(0, CART_MISTO) : es.giri[+d.g].stati;
+      lista = mescola(stati).map(function (k) { return { m: d.m, k: k }; });
+      id = d.g === 'tutta' ? '*' : es.giri[+d.g].titolo;
+    }
+    S.cart = { lista: lista, stati: stati, i: 0, scelto: null, esito: null, zoom: id && id !== '*', intera: false, id: id, m: d.m };
+    vai('cartGiro');
+  };
+  AZ.cartTocca = function (d) { S.cart.scelto = d.k; render(); };
+  AZ.cartZoom = function () { S.cart.intera = !S.cart.intera; render(); };
+  // al primo tentativo decide se lo Stato resta tra quelli da rivedere; se non lo sa torna una volta a fine giro
+  function cartSegna(ok) {
+    var g = S.cart, it = g.lista[g.i], p = cartProg(S.cartId), k = it.m + '|' + it.k;
+    if (!it.bis) {
+      p.rivedere = p.rivedere.filter(function (x) { return x !== k; });
+      if (!ok) { p.rivedere.push(k); g.lista.push({ m: it.m, k: it.k, bis: true }); }
+    }
+    salva();
+  }
+  AZ.cartConferma = function () {
+    var g = S.cart;
+    if (!g.scelto || g.esito) return;
+    g.esito = g.scelto === g.lista[g.i].k ? 'si' : 'no';
+    cartSegna(g.esito === 'si');
+    render();
+  };
+  AZ.cartMostra = function () { S.cart.esito = 'mostra'; render(); };
+  AZ.cartVoto = function (d) { cartSegna(d.v === 'si'); AZ.cartAvanti(); };
+  AZ.cartAvanti = function () {
+    var g = S.cart;
+    g.i++; g.scelto = null; g.esito = null;
+    if (g.i >= g.lista.length) {
+      if (g.id) { var p = cartProg(S.cartId).giri; p[g.id] = p[g.id] || {}; p[g.id][g.m] = oggi(); salva(); }
+      suona(SUONO_STELLA);
+    }
+    render();
+  };
   AZ.home = function () { S.papa = false; S.aiuto = false; vai('oggi'); };
   AZ.chiudiFx = function () { $fx.innerHTML = ''; };
   AZ.settimana = function () {

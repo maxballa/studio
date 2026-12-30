@@ -1,0 +1,16 @@
+{
+  "esercizi": [
+    {
+      "id": "europa-stati-capitali",
+      "titolo": "Gli Stati d'Europa e le capitali",
+      "giri": [
+        { "titolo": "Penisola iberica e Italia", "stati": ["PT", "ES", "AD", "IT", "SM", "VA", "MT"] },
+        { "titolo": "Francia, Benelux e isole britanniche", "stati": ["FR", "MC", "BE", "NL", "LU", "GB", "IE"] },
+        { "titolo": "Europa centrale", "stati": ["DE", "CH", "LI", "AT", "PL", "CZ", "SK", "HU"] },
+        { "titolo": "Nord e Paesi baltici", "stati": ["IS", "NO", "SE", "FI", "DK", "EE", "LV", "LT"] },
+        { "titolo": "Penisola balcanica", "stati": ["SI", "HR", "BA", "RS", "ME", "XK", "MK", "AL", "GR", "BG"] },
+        { "titolo": "Europa orientale e Cipro", "stati": ["RO", "MD", "UA", "BY", "RU", "CY"] }
+      ]
+    }
+  ]
+}

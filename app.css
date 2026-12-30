@@ -173,6 +173,32 @@ p { margin: 0; }
 .punteggio { width: 180px; height: 180px; border-radius: 999px; background: #fff; color: var(--ink); display: flex; flex-direction: column; align-items: center; justify-content: center; }
 .punteggio b { font-family: var(--titoli); font-size: 80px; line-height: 1; }
 
+/* cartina */
+.cart-griglia { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 24px; flex-grow: 1; align-items: start; }
+.cart-griglia.gioco { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+.cart-riquadro { position: relative; background: #DCEBFA; border-radius: 28px; overflow: hidden; height: min(600px, calc(100dvh - 210px)); min-height: 360px; }
+.gioco .cart-riquadro { height: min(680px, calc(100dvh - 130px)); }
+.carta { display: block; width: 100%; height: 100%; touch-action: manipulation; }
+.carta path { stroke: #7A6C8E; stroke-width: 1px; vector-effect: non-scaling-stroke; stroke-linejoin: round; }
+.carta .fondo { fill: #EFE9E1; stroke: #D3C9BC; }
+.carta .stato { fill: #fff; }
+.carta [data-a] { cursor: pointer; }
+.carta .fatto { fill: #A9DED7; }
+.carta path.scelto, .carta path.altro { fill: var(--giallo); }
+.carta path.giusto { fill: var(--viola); }
+.carta .presa { fill: transparent; }
+.carta .segno { fill: #fff; stroke: #7A6C8E; stroke-width: 2px; vector-effect: non-scaling-stroke; }
+.carta .punto.fatto .segno { fill: #A9DED7; }
+.carta .punto.scelto .segno, .carta .punto.altro .segno { fill: var(--giallo); stroke: var(--ink); stroke-width: 3px; }
+.carta .punto.giusto .segno { fill: var(--viola); stroke: var(--ink); stroke-width: 3px; }
+.carta .capitale { fill: var(--corallo); stroke: #fff; stroke-width: 2px; vector-effect: non-scaling-stroke; }
+.carta text { font-family: var(--titoli); font-weight: 600; fill: var(--ink); stroke: #fff; paint-order: stroke; stroke-linejoin: round; pointer-events: none; }
+.cart-giro { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 8px 0; border-top: 2px solid var(--line); font-size: 18px; }
+.cart-giro > .row { flex-shrink: 0; gap: 8px; flex-wrap: nowrap; }
+.cart-giro .link { font-size: 16px; padding: 8px 12px; }
+.cart-ok { background: var(--geo-chiaro); border-color: var(--geo-chiaro); color: var(--geo-testo); }
+@media (max-width: 860px) { .cart-griglia, .cart-griglia.gioco { grid-template-columns: minmax(0, 1fr); } .cart-riquadro, .gioco .cart-riquadro { height: 60vh; } .cart-giro { flex-wrap: wrap; } }
+
 /* settimana */
 .orario { display: grid; grid-template-columns: 64px repeat(5, minmax(0, 1fr)); gap: 8px; }
 .orario .giorno { font-family: var(--titoli); font-weight: 600; font-size: 18px; text-align: center; padding: 6px 0; border-radius: 12px; }
