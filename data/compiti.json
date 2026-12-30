@@ -71,17 +71,31 @@
     { "id": "2027-01-08-musica-deandre", "consegna": "2027-01-08", "materia": "Musica", "tipo": "scritto", "testo": "Ricerca personale sul concept album Non al denaro non all'amore né al cielo di Fabrizio De André" },
     { "id": "2027-01-08-grammatica", "consegna": "2027-01-08", "materia": "Grammatica", "tipo": "scritto", "testo": "Volume di sintassi: tutti gli esercizi di pag. 23 e 24, pag. 39 n. 1-3" },
 
+    { "id": "2027-01-11-geografia-belgio", "consegna": "2027-01-11", "materia": "Geografia", "tipo": "scritto", "testo": "Completare sul quaderno lo schema sul Belgio" },
+    { "id": "2027-01-11-inglese-esercizi-48", "consegna": "2027-01-11", "materia": "Inglese", "tipo": "scritto", "testo": "Finire tutti gli esercizi di pag. 48, pag. 49 n. 7, 10, 11 e 12, pag. 50 n. 15 e 19" },
+    { "id": "2027-01-11-inglese-esercizi-38", "consegna": "2027-01-11", "materia": "Inglese", "tipo": "scritto", "testo": "Esercizi pag. 38 dal n. 1 al 6, pag. 156 n. 1, 2, 4 e 5, pag. 157 n. 1 e 2" },
+    { "id": "2027-01-11-geometria", "consegna": "2027-01-11", "materia": "Geometria", "tipo": "scritto", "testo": "Esercizi pag. 283-284 dal n. 3 al n. 9 e pag. 285 (tranne il n. 3)" },
+
+    { "id": "2027-01-12-inglese-verbi", "consegna": "2027-01-12", "materia": "Inglese", "tipo": "studio", "testo": "Test sui verbi irregolari, parte 1: studiare pag. 212" },
     { "id": "2027-01-12-musica-ripasso", "consegna": "2027-01-12", "materia": "Musica", "tipo": "pratica", "testo": "Ripassare i brani fatti finora, fino a Moon River" },
     { "id": "2027-01-12-musica-brani-nuovi", "consegna": "2027-01-12", "materia": "Musica", "tipo": "pratica", "testo": "Studiare i brani nuovi: Love me tender, Scarborough Fair, Lili Marlene" },
     { "id": "2027-01-12-approfondimento-diario", "consegna": "2027-01-12", "materia": "Approfondimento", "tipo": "scritto", "testo": "Scrivere sul diario il racconto delle vacanze di Natale", "nota": "La prof rivede i diari e valuta l'impegno." },
+
+    { "id": "2027-01-13-scienze-esposizioni", "consegna": "2027-01-13", "materia": "Scienze", "tipo": "studio", "testo": "Esposizioni sugli elementi chimici", "nota": "Sul registro c'è solo il titolo. La stessa voce c'è anche giovedì 7 gennaio." },
+    { "id": "2027-01-13-inglese-interrogazione", "consegna": "2027-01-13", "materia": "Inglese", "tipo": "studio", "testo": "Interrogazione di cultura inglese: Bristol, \"My City\" e due bio-cards" },
 
     { "id": "2027-01-14-storia-studio", "consegna": "2027-01-14", "materia": "Storia", "tipo": "studio", "testo": "Studiare fino a pag. 37 compresa" },
     { "id": "2027-01-14-aritmetica-verifica", "consegna": "2027-01-14", "materia": "Aritmetica", "tipo": "studio", "testo": "Verifica di aritmetica sulle operazioni con le frazioni" },
 
     { "id": "2027-01-15-edcivica-percorso", "consegna": "2027-01-15", "materia": "Educazione civica", "tipo": "pratica", "testo": "Barriere architettoniche: fare il percorso scelto e annotare barriere ed elementi facilitatori", "nota": "Percorso abituale a piedi di 10-15 minuti, con un oggetto su ruote che simula la carrozzina (passeggino, bici, trolley, carrello). Da sola o in coppia. Annotare, anche con foto, le barriere permanenti o temporanee e gli elementi che aiutano (rampe, montascale)." },
     { "id": "2027-01-15-edcivica-elaborato", "consegna": "2027-01-15", "materia": "Educazione civica", "tipo": "scritto", "testo": "Barriere architettoniche: preparare l'elaborato e consegnarlo su Classroom entro il 15 gennaio", "nota": "Cartaceo (cartellone, testo con foto) o digitale (video, slide, documento). Deve mostrare il percorso, le barriere, gli elementi facilitatori e i commenti personali. Se è cartaceo, caricare una foto su Classroom e portarlo in classe il 15." },
-    { "id": "2027-01-15-geografia-verifica", "consegna": "2027-01-15", "materia": "Geografia", "tipo": "studio", "testo": "Verifica di geografia: posizione degli Stati sulla carta muta e capitali", "nota": "Sul registro è segnata venerdì 15 alle 12, ma il venerdì non c'è geografia." },
+    { "id": "2027-01-15-geografia-verifica", "consegna": "2027-01-15", "materia": "Geografia", "tipo": "studio", "testo": "Verifica di geografia: posizione degli Stati sulla carta muta e capitali", "nota": "Su tutta l'Europa. Per studiare usare le risorse digitali indicate su Classroom. Sul registro è segnata venerdì 15 alle 12, ma il venerdì non c'è geografia." },
 
-    { "id": "2027-01-19-approfondimento-libro", "consegna": "2027-01-19", "materia": "Approfondimento", "tipo": "pratica", "testo": "Portare il libro \"In cerca di giorni felici\" di Ana Novac", "nota": "Mondadori editore." }
+    { "id": "2027-01-19-inglese-verbi", "consegna": "2027-01-19", "materia": "Inglese", "tipo": "studio", "testo": "Test sui verbi irregolari, parte 2: studiare pag. 213" },
+    { "id": "2027-01-19-approfondimento-libro", "consegna": "2027-01-19", "materia": "Approfondimento", "tipo": "pratica", "testo": "Portare il libro \"In cerca di giorni felici\" di Ana Novac", "nota": "Mondadori editore." },
+
+    { "id": "2027-01-20-storia-verifica", "consegna": "2027-01-20", "materia": "Storia", "tipo": "studio", "testo": "Verifica di storia sulla Riforma protestante e la Riforma cattolica", "nota": "Sul registro è segnata mercoledì 20 per tutto il giorno, senza l'ora." },
+
+    { "id": "2027-01-22-grammatica-verifica", "consegna": "2027-01-22", "materia": "Grammatica", "tipo": "studio", "testo": "Verifica di analisi logica: divisione in sintagmi, predicati e soggetto" }
   ]
 }
