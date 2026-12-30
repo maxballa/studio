@@ -84,7 +84,6 @@
     { "id": "2027-01-13-scienze-esposizioni", "consegna": "2027-01-13", "materia": "Scienze", "tipo": "studio", "testo": "Esposizioni sugli elementi chimici", "nota": "Sul registro c'è solo il titolo. La stessa voce c'è anche giovedì 7 gennaio." },
     { "id": "2027-01-13-inglese-interrogazione", "consegna": "2027-01-13", "materia": "Inglese", "tipo": "studio", "testo": "Interrogazione di cultura inglese: Bristol, \"My City\" e due bio-cards" },
 
-    { "id": "2027-01-14-storia-studio", "consegna": "2027-01-14", "materia": "Storia", "tipo": "studio", "testo": "Studiare fino a pag. 37 compresa" },
     { "id": "2027-01-14-aritmetica-verifica", "consegna": "2027-01-14", "materia": "Aritmetica", "tipo": "studio", "testo": "Verifica di aritmetica sulle operazioni con le frazioni" },
 
     { "id": "2027-01-15-edcivica-percorso", "consegna": "2027-01-15", "materia": "Educazione civica", "tipo": "pratica", "testo": "Barriere architettoniche: fare il percorso scelto e annotare barriere ed elementi facilitatori", "nota": "Percorso abituale a piedi di 10-15 minuti, con un oggetto su ruote che simula la carrozzina (passeggino, bici, trolley, carrello). Da sola o in coppia. Annotare, anche con foto, le barriere permanenti o temporanee e gli elementi che aiutano (rampe, montascale)." },
