@@ -34,8 +34,14 @@
     { "data": "2026-12-18", "ora": 3, "materia": "Geografia", "tipo": "Verifica", "cosa": "La Francia (sul registro è segnata venerdì alle 13)" },
     { "data": "2026-12-22", "ora": 4, "materia": "Musica", "tipo": "Interrogazione", "cosa": "Moon River" },
     { "data": "2027-01-07", "ora": 6, "materia": "Scienze", "tipo": "Interrogazione", "cosa": "Esposizioni sugli elementi chimici (sul registro c'è solo il titolo)" },
+    { "data": "2027-01-12", "ora": 3, "materia": "Inglese", "tipo": "Verifica", "cosa": "Verbi irregolari, parte 1 (pag. 212)" },
+    { "data": "2027-01-13", "ora": 2, "materia": "Scienze", "tipo": "Interrogazione", "cosa": "Esposizioni sugli elementi chimici (sul registro c'è solo il titolo)" },
+    { "data": "2027-01-13", "ora": 3, "materia": "Inglese", "tipo": "Interrogazione", "cosa": "Cultura inglese: Bristol, \"My City\" e due bio-cards" },
     { "data": "2027-01-14", "ora": 5, "materia": "Aritmetica", "tipo": "Verifica", "cosa": "Le operazioni con le frazioni" },
-    { "data": "2027-01-15", "ora": 5, "materia": "Geografia", "tipo": "Verifica", "cosa": "Stati sulla carta muta e capitali (sul registro è segnata venerdì alle 12)" }
+    { "data": "2027-01-15", "ora": 5, "materia": "Geografia", "tipo": "Verifica", "cosa": "Stati sulla carta muta e capitali (sul registro è segnata venerdì alle 12)" },
+    { "data": "2027-01-19", "ora": 3, "materia": "Inglese", "tipo": "Verifica", "cosa": "Verbi irregolari, parte 2 (pag. 213)" },
+    { "data": "2027-01-20", "ora": 5, "materia": "Storia", "tipo": "Verifica", "cosa": "Riforma protestante e Riforma cattolica (sul registro non c'è l'ora)" },
+    { "data": "2027-01-22", "ora": 5, "materia": "Grammatica", "tipo": "Verifica", "cosa": "Analisi logica: divisione in sintagmi, predicati e soggetto" }
   ],
   "note": [
     { "data": "2026-10-27", "ora": 1, "materia": "Aritmetica", "testo": "Foglio protocollo per la verifica" },
